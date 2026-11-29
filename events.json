@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:04:59Z",
+  "updatedAt": "2026-11-29T01:18:07Z",
   "games": [
     {
       "id": "hsr",
@@ -30,6 +30,12 @@
       "name": "Arknights: Endfield",
       "shortName": "Endfield",
       "colorHex": "#FBC02D"
+    },
+    {
+      "id": "nte",
+      "name": "Neverness to Everness",
+      "shortName": "NTE",
+      "colorHex": "#EC407A"
     }
   ],
   "events": [
@@ -1059,6 +1065,110 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest/scale-to-width-down/450?cb=20260726044507"
+    },
+    {
+      "id": "nte-beyond-the-rails-2026-11-05",
+      "gameId": "nte",
+      "title": "Beyond the Rails: 13",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-11-05T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-11-19T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+    },
+    {
+      "id": "nte-nb-beyond-the-rails-glinting-circle-2026-11-05",
+      "gameId": "nte",
+      "title": "Beyond the Rails: Glinting Circle",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-11-05T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-11-19T05:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+    },
+    {
+      "id": "nte-banner-shinku-2026-11-11",
+      "gameId": "nte",
+      "title": "Shinku (Limited Board)",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-02T05:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-beyond-the-rails-2026-11-19",
+      "gameId": "nte",
+      "title": "Beyond the Rails: 14",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-11-19T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-03T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+    },
+    {
+      "id": "nte-banner-chaos-2026-12-02",
+      "gameId": "nte",
+      "title": "Chaos (Limited Board)",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-offline-equations-2026-12-02",
+      "gameId": "nte",
+      "title": "Offline Equations",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+    },
+    {
+      "id": "nte-beyond-the-rails-2026-12-03",
+      "gameId": "nte",
+      "title": "Beyond the Rails: 15",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-12-03T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-17T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+    },
+    {
+      "id": "nte-beyond-the-rails-2026-12-17",
+      "gameId": "nte",
+      "title": "Beyond the Rails: 16",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-12-17T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-31T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
     },
     {
       "id": "wuwa-g8-ascendant-aces-2026-11-12",

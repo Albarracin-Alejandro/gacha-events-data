@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:42:41Z",
+  "updatedAt": "2026-11-29T01:55:35Z",
   "games": [
     {
       "id": "hsr",
@@ -1077,7 +1077,7 @@
       "endRaw": "2026-11-19T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
     },
     {
       "id": "nte-nb-beyond-the-rails-glinting-circle-2026-11-05",
@@ -1087,10 +1087,75 @@
       "subType": "Beyond the Rails",
       "startRaw": "2026-11-05T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-11-19T05:59:00",
-      "endMode": "SERVER_TIME",
+      "endRaw": "2026-11-19T05:59:00+08:00",
+      "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-fandom-android-dreams",
+      "gameId": "nte",
+      "title": "Android Dreams",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+    },
+    {
+      "id": "nte-fandom-city-logistics",
+      "gameId": "nte",
+      "title": "City Logistics",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+    },
+    {
+      "id": "nte-fandom-hunter-s-crucible",
+      "gameId": "nte",
+      "title": "Hunter's Crucible",
+      "type": "ENDGAME",
+      "subType": "Hunter's Crucible",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/ee/Hunter%27s_Crucible_Icon.png/revision/latest?cb=20261112032039"
+    },
+    {
+      "id": "nte-fandom-tycoon-s-deck",
+      "gameId": "nte",
+      "title": "Tycoon's Deck",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+    },
+    {
+      "id": "nte-banner-elyms-2026-11-11",
+      "gameId": "nte",
+      "title": "Elyms (Limited Board)",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-02T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-banner-shinku-2026-11-11",
@@ -1100,8 +1165,8 @@
       "subType": "Limited Board",
       "startRaw": "2026-11-11T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00",
-      "endMode": "SERVER_TIME",
+      "endRaw": "2026-12-02T05:59:00+08:00",
+      "endMode": "GLOBAL",
       "colorHex": "#EC407A",
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
@@ -1116,20 +1181,7 @@
       "endRaw": "2026-12-03T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
-    },
-    {
-      "id": "nte-banner-chaos-2026-12-02",
-      "gameId": "nte",
-      "title": "Chaos (Limited Board)",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
     },
     {
       "id": "nte-offline-equations-2026-12-02",
@@ -1142,7 +1194,33 @@
       "endRaw": "2026-12-23T05:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+    },
+    {
+      "id": "nte-banner-exe-2026-12-02",
+      "gameId": "nte",
+      "title": "Exe (Limited Board)",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-banner-chaos-2026-12-02",
+      "gameId": "nte",
+      "title": "Chaos (Limited Board)",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-beyond-the-rails-2026-12-03",
@@ -1155,7 +1233,7 @@
       "endRaw": "2026-12-17T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
     },
     {
       "id": "nte-beyond-the-rails-2026-12-17",
@@ -1168,7 +1246,7 @@
       "endRaw": "2026-12-31T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
     },
     {
       "id": "wuwa-g8-ascendant-aces-2026-11-12",

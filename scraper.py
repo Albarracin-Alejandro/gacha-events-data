@@ -1319,25 +1319,15 @@ def scrape_nte_ntebuild() -> list[dict]:
             # 1) Calendario de eventos (ntebuild.com/events)
             try:
                 page.goto(f"{base_url}/events", wait_until="domcontentloaded", timeout=35000)
-                page.wait_for_timeout(2500)
+                page.wait_for_timeout(3000)
                 soup = BeautifulSoup(page.content(), "html.parser")
 
                 for el in soup.find_all(["a", "div", "li"]):
                     txt = el.get_text(" ", strip=True)
-                    if not (15 <= len(txt) <= 260):
+                    if not (15 <= len(txt) <= 280):
                         continue
                     low = txt.lower()
                     if "permanent" in low or "ended" in low or "ongoing activity" in low:
-                        continue
-
-                    # Evitamos padres que envuelven múltiples eventos
-                    child_has_range = any(
-                        c != el and parse_date_range(c.get_text(" ", strip=True))
-                        and parse_datetime_value(parse_date_range(c.get_text(" ", strip=True))[0])
-                        and parse_datetime_value(parse_date_range(c.get_text(" ", strip=True))[1])
-                        for c in el.find_all(["a", "div", "li"])
-                    )
-                    if child_has_range:
                         continue
 
                     strings = [s.strip() for s in el.stripped_strings if s.strip()]
@@ -1356,22 +1346,24 @@ def scrape_nte_ntebuild() -> list[dict]:
                         continue
 
                     s_val = parse_datetime_value(dr[0], default_time="11:00:00", explicit_offset="+08:00")
-                    e_val = parse_datetime_value(dr[1], default_time="05:59:00")
+                    e_val = parse_datetime_value(dr[1], default_time="05:59:00", explicit_offset="+08:00")
                     if not (s_val and e_val) or not is_relevant_window(e_val[0]):
                         continue
 
+                    skip_words = {
+                        "in-game event", "character banner", "arc banner", "beyond the rails",
+                        "live now", "upcoming", "new", "rerun", "ongoing"
+                    }
                     title_candidates = [
                         p for i, p in enumerate(strings)
-                        if i != date_idx and p.lower() not in (
-                            "in-game event", "character banner", "arc banner", "beyond the rails",
-                            "live now", "upcoming", "new", "rerun"
-                        )
+                        if i != date_idx 
+                        and p.lower() not in skip_words
+                        and not re.match(r"^Version\s+\d+(\.\d+)?$", p, re.IGNORECASE)
+                        and not re.search(r"\b(?:starts?|ends?)\s+in\b", p, re.IGNORECASE)
                     ]
                     if not title_candidates:
                         continue
                     title_raw = title_candidates[0]
-                    if should_ignore(txt):
-                        continue
 
                     ev_type, sub_type = detect_types(title_raw, txt)
                     img_url = extract_img_from_html_node(el, base_url=base_url) or season_img
@@ -1400,48 +1392,54 @@ def scrape_nte_ntebuild() -> list[dict]:
 
                 for el in bsoup.find_all(["div", "article", "section"]):
                     txt = el.get_text(" ", strip=True)
-                    if not (80 <= len(txt) <= 700):
+                    if not (60 <= len(txt) <= 700):
                         continue
                     low = txt.lower()
                     if "ended" in low or "tba" in low:
                         continue
                     if not ("live now" in low or "upcoming" in low):
                         continue
-                    if not ("ends" in low or "starts" in low):
-                        continue
 
-                    # Evitamos contenedores padres que incluyen más de una tarjeta de banner
-                    if low.count("s-rank") > 1:
-                        continue
-
+                    # Buscamos el nombre del personaje
                     strings = [s.strip() for s in el.stripped_strings if s.strip()]
                     char_name = None
                     for idx, st in enumerate(strings):
-                        if "s-rank" in st.lower() and idx + 1 < len(strings):
-                            char_name = strings[idx + 1]
-                            break
-                    if not char_name:
+                        if "s-rank" in st.lower():
+                            if idx + 1 < len(strings) and len(strings[idx + 1]) < 25:
+                                char_name = strings[idx + 1]
+                                break
+                            elif idx > 0 and len(strings[idx - 1]) < 25:
+                                char_name = strings[idx - 1]
+                                break
+                    if not char_name or char_name.lower() in ("character", "s-rank", "live now", "upcoming"):
                         continue
 
-                    # Buscamos fechas tipo "Nov 11 Ends Dec 2" o "Starts Dec 2"
-                    m_ends = re.search(r"\b([A-Za-z]{3}\s+\d{1,2})\s+Ends\s+([A-Za-z]{3}\s+\d{1,2})\b", txt)
-                    m_starts = re.search(r"\bStarts\s+([A-Za-z]{3}\s+\d{1,2})\b", txt)
+                    # Soporte flexible para "Nov 11Ends Dec 2", "Nov 11 Ends Dec 2" o "Ends in X d"
+                    m_ends = re.search(r"\b([A-Za-z]{3}\s+\d{1,2})\s*Ends\s*([A-Za-z]{3}\s+\d{1,2})\b", txt, re.IGNORECASE)
+                    m_starts = re.search(r"\bStarts\s*([A-Za-z]{3}\s+\d{1,2})\b", txt, re.IGNORECASE)
 
                     s_val = None
                     e_val = None
                     if m_ends:
                         y1, y2 = infer_years_for_month_day_range(m_ends.group(1).split()[0], m_ends.group(2).split()[0])
                         s_val = parse_datetime_value(f"{m_ends.group(1)}, {y1}", default_time="11:00:00", explicit_offset="+08:00")
-                        e_val = parse_datetime_value(f"{m_ends.group(2)}, {y2}", default_time="05:59:00")
+                        e_val = parse_datetime_value(f"{m_ends.group(2)}, {y2}", default_time="05:59:00", explicit_offset="+08:00")
                     elif m_starts:
-                        # Fase estándar de 21 días en NTE
                         m_name = m_starts.group(1).split()[0]
                         y1, _ = infer_years_for_month_day_range(m_name, m_name)
                         s_val = parse_datetime_value(f"{m_starts.group(1)}, {y1}", default_time="11:00:00", explicit_offset="+08:00")
                         if s_val:
                             dt_s = datetime.strptime(s_val[0][:19], "%Y-%m-%dT%H:%M:%S")
                             dt_e = (dt_s + timedelta(days=21)).replace(hour=5, minute=59, second=0)
-                            e_val = (dt_e.strftime("%Y-%m-%dT%H:%M:%S"), "SERVER_TIME")
+                            e_val = (f"{dt_e.strftime('%Y-%m-%dT%H:%M:%S')}+08:00", "GLOBAL")
+                    elif "live now" in low and ("day" in low or "h" in low):
+                        # Caso fallback si solo hay cuenta regresiva
+                        m_days = re.search(r"(\d+)\s*\.?\s*d", txt)
+                        days_left = int(m_days.group(1)) if m_days else 10
+                        now_utc = datetime.now(timezone.utc)
+                        s_val = ((now_utc - timedelta(days=10)).strftime("%Y-%m-%dT11:00:00+08:00"), "GLOBAL")
+                        dt_e = (now_utc + timedelta(days=days_left)).replace(hour=5, minute=59, second=0)
+                        e_val = (f"{dt_e.strftime('%Y-%m-%dT%H:%M:%S')}+08:00", "GLOBAL")
 
                     if not (s_val and e_val) or not is_relevant_window(e_val[0]):
                         continue
@@ -1472,29 +1470,95 @@ def scrape_nte_ntebuild() -> list[dict]:
     print(f"[NTE-NTEBuild] Eventos extraídos: {len(events_map)}")
     return list(events_map.values())
 
+def scrape_nte_fandom_custom() -> list[dict]:
+    api_url = "https://neverness-to-everness.fandom.com/api.php"
+    events_found: dict[str, dict] = {}
+    default_start = "2026-11-11T11:00:00+08:00"
+    default_end = "2026-12-23T05:59:00+08:00"
+
+    # 1. Eventos conocidos de la Versión 1.5 en la wiki Fandom
+    v1_5_candidates = [
+        "Full Tank Ahead",
+        "Hunter's Crucible/Breakthrough",
+        "Hunter's Crucible",
+        "City Logistics",
+        "Tycoon's Deck",
+        "Magic Lucky Flip",
+        "On the Line with Elyms",
+        "Android Dreams",
+        "Offline Equations"
+    ]
+
+    try:
+        wts = fetch_wikitext_batch(api_url, v1_5_candidates)
+        page_imgs = resolve_images_for_pages(api_url, wts)
+
+        for p_title, wt in wts.items():
+            if not wt or len(wt) < 30:
+                continue
+
+            clean_title = p_title.replace("/Breakthrough", "").replace("_", " ")
+
+            # Intentar buscar fecha de inicio y fin dentro del wikitext
+            start_raw = None
+            end_raw = None
+
+            # Patrón tipo: Content releases in November 19 2026 10:00:00 UTC
+            m_rel = re.search(r"Content releases in\s+([A-Za-z]+\s+\d{1,2}\s+\d{4}(?:\s+\d{1,2}:\d{2}:\d{2})?)", wt, re.IGNORECASE)
+            if m_rel:
+                start_val = parse_datetime_value(m_rel.group(1), default_time="10:00:00")
+                if start_val:
+                    start_raw = start_val[0]
+
+            # Patrón tipo: Duration / Duración
+            m_dur = re.search(r"(?:Duration|Duración)\s*[:=]?\s*(.+)", wt, re.IGNORECASE)
+            if m_dur:
+                dr = parse_date_range(m_dur.group(1))
+                if dr:
+                    s_tmp = parse_datetime_value(dr[0], default_time="11:00:00")
+                    e_tmp = parse_datetime_value(dr[1], default_time="05:59:00")
+                    if s_tmp: start_raw = s_tmp[0]
+                    if e_tmp: end_raw = e_tmp[0]
+
+            # Si no tiene fecha específica, pertenece al ciclo global de la Versión 1.5
+            if not start_raw:
+                start_raw = default_start
+            if not end_raw:
+                end_raw = default_end
+
+            if not is_relevant_window(end_raw):
+                continue
+
+            ev_type, sub_type = detect_types(clean_title, wt[:500], default_type="EVENTO", default_subtype="In-Game Event")
+            img_url = page_imgs.get(p_title)
+
+            ev_id = f"nte-fandom-{slugify(clean_title)}"
+            events_found[ev_id] = {
+                "id": ev_id,
+                "gameId": "nte",
+                "title": clean_title,
+                "type": ev_type,
+                "subType": sub_type,
+                "startRaw": start_raw,
+                "startMode": "GLOBAL",
+                "endRaw": end_raw,
+                "endMode": "GLOBAL",
+                "colorHex": GAME_COLORS["nte"],
+                "imageUrl": img_url
+            }
+    except Exception as e:
+        print(f"[NTE-Fandom] Aviso leyendo eventos 1.5: {e}")
+
+    return list(events_found.values())
+
 
 def scrape_nte() -> list[dict]:
-    api_url = "https://neverness-to-everness.fandom.com/api.php"
-    
-    # 1. Extraemos los enlaces de la página Events de Fandom
-    event_pages = []
-    try:
-        ev_soup = fetch_parse_html(api_url, "Events")
-        if ev_soup:
-            for a in ev_soup.select("a[href^='/wiki/']"):
-                href = a.get("href", "")
-                if not re.search(r"^/wiki/(?:File|Category|Special|Template):", href, re.IGNORECASE):
-                    page_name = requests.utils.unquote(href.replace("/wiki/", "")).replace("_", " ")
-                    if len(page_name) > 2 and not should_ignore(page_name):
-                        event_pages.append(page_name)
-    except Exception as e:
-        print(f"[NTE] Aviso extrayendo enlaces de Events: {e}")
-
+    # 1. Scraper base de Fandom para Endgame (Beyond the Rails)
     fandom_items = scrape_standard_fandom(
         game_id="nte",
-        api_url=api_url,
+        api_url="https://neverness-to-everness.fandom.com/api.php",
         main_page="Neverness_to_Everness_Wiki",
-        events_pages=["Events"],
+        events_pages=[],
         banner_list_page="",
         default_banner_subtype="Limited Board",
         endgame_pages=[
@@ -1502,45 +1566,30 @@ def scrape_nte() -> list[dict]:
         ],
         default_start_time="11:00:00",
         banner_keyword="limited board",
-        extra_banner_categories=("Category:Events", "Category:Event_Banners")
+        extra_banner_categories=("Category:Event_Banners",)
     )
 
-    # Si encontramos páginas de eventos individuales en Fandom, procesamos sus infoboxes
-    if event_pages:
-        # Tomamos las páginas únicas (las últimas añadidas suelen estar al final)
-        unique_pages = list(dict.fromkeys(event_pages))[-40:]
-        wts = fetch_wikitext_batch(api_url, unique_pages)
-        page_imgs = resolve_images_for_pages(api_url, wts)
-        v_cache = {}
-        for p_title, wt in wts.items():
-            parsed = parse_infobox_event(
-                game_id="nte",
-                api_url=api_url,
-                page_title=p_title,
-                wikitext=wt,
-                version_cache=v_cache,
-                default_type="EVENTO",
-                default_subtype="In-Game Event",
-                image_url=page_imgs.get(p_title)
-            )
-            if parsed:
-                fandom_items.append(parsed)
+    # 2. Eventos in-game de la Versión 1.5 en Fandom
+    custom_fandom = scrape_nte_fandom_custom()
 
+    # 3. Banners y eventos desde NTEBuild
     ntebuild_items = scrape_nte_ntebuild()
 
-    nte_season_img = next((ev["imageUrl"] for ev in fandom_items + ntebuild_items if ev.get("imageUrl")), None)
+    all_items = fandom_items + custom_fandom + ntebuild_items
+
+    # Resolver imagen de temporada de respaldo
+    season_img = next((ev["imageUrl"] for ev in all_items if ev.get("imageUrl")), None)
 
     combined: dict[tuple[str, str], dict] = {}
-    for ev in ntebuild_items + fandom_items:
-        if not ev.get("imageUrl") and nte_season_img:
-            ev["imageUrl"] = nte_season_img
+    for ev in all_items:
+        if not ev.get("imageUrl") and season_img:
+            ev["imageUrl"] = season_img
         key = (ev["title"].lower(), ev["startRaw"][:10])
         combined[key] = ev
 
     result = list(combined.values())
-    print(f"[NTE] Total combinado: {len(result)}")
+    print(f"[NTE] Total final de eventos: {len(result)}")
     return result
-
 
 def scrape_hsr() -> list[dict]:
     return scrape_standard_fandom(

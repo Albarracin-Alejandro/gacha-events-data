@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:55:35Z",
+  "updatedAt": "2026-11-29T04:27:37Z",
   "games": [
     {
       "id": "hsr",
@@ -1065,19 +1065,6 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest/scale-to-width-down/450?cb=20260726044507"
-    },
-    {
-      "id": "nte-beyond-the-rails-2026-11-05",
-      "gameId": "nte",
-      "title": "Beyond the Rails: 13",
-      "type": "ENDGAME",
-      "subType": "Beyond the Rails",
-      "startRaw": "2026-11-05T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-19T04:00:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
     },
     {
       "id": "nte-nb-beyond-the-rails-glinting-circle-2026-11-05",

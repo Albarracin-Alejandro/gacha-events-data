@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:44:12Z",
+  "updatedAt": "2026-11-29T23:29:43Z",
   "games": [
     {
       "id": "hsr",
@@ -1028,6 +1028,32 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest/scale-to-width-down/450?cb=20260726044453"
     },
     {
+      "id": "hsr-pure-fiction-2026-11-30",
+      "gameId": "hsr",
+      "title": "Pure Fiction: 4.7",
+      "type": "ENDGAME",
+      "subType": "Pure Fiction",
+      "startRaw": "2026-11-30T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-11T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
+      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-30",
+      "gameId": "hsr",
+      "title": "Divergent Universe: Cyclical Extrapolation",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-30T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-07T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
       "id": "hsr-coalesced-truths-2026-12-02",
       "gameId": "hsr",
       "title": "Coalesced Truths",
@@ -1815,8 +1841,8 @@
       "subType": "Deadly Assault",
       "startRaw": "2026-11-20T04:00:00",
       "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-04T03:59:59",
-      "endMode": "SERVER_TIME",
+      "endRaw": "2026-12-02T03:59:59+08:00",
+      "endMode": "GLOBAL",
       "colorHex": "#FF7043",
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/8a/Event_Deadly_Assault.png/revision/latest/scale-to-width-down/450?cb=20250422192918"
     },

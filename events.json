@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:27:37Z",
+  "updatedAt": "2026-11-29T14:44:12Z",
   "games": [
     {
       "id": "hsr",
@@ -1065,19 +1065,6 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest/scale-to-width-down/450?cb=20260726044507"
-    },
-    {
-      "id": "nte-nb-beyond-the-rails-glinting-circle-2026-11-05",
-      "gameId": "nte",
-      "title": "Beyond the Rails: Glinting Circle",
-      "type": "ENDGAME",
-      "subType": "Beyond the Rails",
-      "startRaw": "2026-11-05T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-11-19T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-fandom-android-dreams",

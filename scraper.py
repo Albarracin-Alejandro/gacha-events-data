@@ -457,12 +457,17 @@ def parse_date_range(text: str) -> Optional[tuple[str, str]]:
     s = re.sub(r"^(?:event duration|duration|period|schedule|date|time)\s*:\s*", "", s, flags=re.IGNORECASE)
 
     date_pat = r"(?:[A-Za-z]+\.?\s+\d{1,2},?\s+\d{4}(?:\s+\d{1,2}:\d{2}(?::\d{2})?)?|\d{4}[/-]\d{1,2}[/-]\d{1,2}[^\s]*|\d{1,2}/\d{1,2}/\d{4})"
+    
+    # Soporte para "From ... to ..."
     m_from_to = re.search(rf"\bFrom\s+({date_pat})\s+to\s+({date_pat})", s, flags=re.IGNORECASE)
     if m_from_to:
         return m_from_to.group(1).strip(), m_from_to.group(2).strip()
 
+    # Patrón de separadores: guiones, guion largo, tilde o flechas (→ o ->)
+    sep_pat = r"\s*(?:[–—~-]|->|→)\s*"
+
     m_short_yr = re.search(
-        r"([A-Za-z]{3,9}\.?\s+\d{1,2})\s*[–—~-]\s*([A-Za-z]{3,9}\.?\s+\d{1,2}),?\s+(\d{4})",
+        rf"([A-Za-z]{{3,9}}\.?\s+\d{{1,2}}){sep_pat}([A-Za-z]{{3,9}}\.?\s+\d{{1,2}}),?\s+(\d{{4}})",
         s
     )
     if m_short_yr:
@@ -470,15 +475,14 @@ def parse_date_range(text: str) -> Optional[tuple[str, str]]:
         return f"{m_short_yr.group(1)}, {year}", f"{m_short_yr.group(2)}, {year}"
 
     m_no_yr = re.search(
-        r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[–—~-]\s*([A-Za-z]{3,9})\.?\s+(\d{1,2})\b",
+        rf"\b([A-Za-z]{{3,9}})\.?\s+(\d{{1,2}}){sep_pat}([A-Za-z]{{3,9}})\.?\s+(\d{{1,2}})\b",
         s
     )
     if m_no_yr and m_no_yr.group(1).lower() in MONTH_MAP and m_no_yr.group(3).lower() in MONTH_MAP:
         y1, y2 = infer_years_for_month_day_range(m_no_yr.group(1), m_no_yr.group(3))
         return f"{m_no_yr.group(1)} {m_no_yr.group(2)}, {y1}", f"{m_no_yr.group(3)} {m_no_yr.group(4)}, {y2}"
 
-    # Numérico sin año con soporte de cruce de año ("12/2 – 1/6")
-    m_num_no_yr = re.search(r"\b(\d{1,2})/(\d{1,2})\s*[–—~-]\s*(\d{1,2})/(\d{1,2})\b", s)
+    m_num_no_yr = re.search(rf"\b(\d{{1,2}})/(\d{{1,2}}){sep_pat}(\d{{1,2}})/(\d{{1,2}})\b", s)
     if m_num_no_yr:
         m1, d1 = int(m_num_no_yr.group(1)), int(m_num_no_yr.group(2))
         m2, d2 = int(m_num_no_yr.group(3)), int(m_num_no_yr.group(4))
@@ -486,11 +490,11 @@ def parse_date_range(text: str) -> Optional[tuple[str, str]]:
             y1, y2 = infer_years_by_month_nums(m1, m2)
             return f"{m1}/{d1}/{y1}", f"{m2}/{d2}/{y2}"
 
-    m_full = re.search(rf"({date_pat})\s*[–—~-]\s*({date_pat})", s)
+    m_full = re.search(rf"({date_pat}){sep_pat}({date_pat})", s)
     if m_full:
         return m_full.group(1).strip(), m_full.group(2).strip()
 
-    parts = re.split(r"\s*[–—~-]\s*", s, maxsplit=1)
+    parts = re.split(sep_pat, s, maxsplit=1)
     if len(parts) == 2:
         return parts[0].strip(), parts[1].strip()
     return None
@@ -1470,9 +1474,25 @@ def scrape_nte_ntebuild() -> list[dict]:
 
 
 def scrape_nte() -> list[dict]:
+    api_url = "https://neverness-to-everness.fandom.com/api.php"
+    
+    # 1. Extraemos los enlaces de la página Events de Fandom
+    event_pages = []
+    try:
+        ev_soup = fetch_parse_html(api_url, "Events")
+        if ev_soup:
+            for a in ev_soup.select("a[href^='/wiki/']"):
+                href = a.get("href", "")
+                if not re.search(r"^/wiki/(?:File|Category|Special|Template):", href, re.IGNORECASE):
+                    page_name = requests.utils.unquote(href.replace("/wiki/", "")).replace("_", " ")
+                    if len(page_name) > 2 and not should_ignore(page_name):
+                        event_pages.append(page_name)
+    except Exception as e:
+        print(f"[NTE] Aviso extrayendo enlaces de Events: {e}")
+
     fandom_items = scrape_standard_fandom(
         game_id="nte",
-        api_url="https://neverness-to-everness.fandom.com/api.php",
+        api_url=api_url,
         main_page="Neverness_to_Everness_Wiki",
         events_pages=["Events"],
         banner_list_page="",
@@ -1482,8 +1502,30 @@ def scrape_nte() -> list[dict]:
         ],
         default_start_time="11:00:00",
         banner_keyword="limited board",
-        extra_banner_categories=("Category:Event_Banners",)
+        extra_banner_categories=("Category:Events", "Category:Event_Banners")
     )
+
+    # Si encontramos páginas de eventos individuales en Fandom, procesamos sus infoboxes
+    if event_pages:
+        # Tomamos las páginas únicas (las últimas añadidas suelen estar al final)
+        unique_pages = list(dict.fromkeys(event_pages))[-40:]
+        wts = fetch_wikitext_batch(api_url, unique_pages)
+        page_imgs = resolve_images_for_pages(api_url, wts)
+        v_cache = {}
+        for p_title, wt in wts.items():
+            parsed = parse_infobox_event(
+                game_id="nte",
+                api_url=api_url,
+                page_title=p_title,
+                wikitext=wt,
+                version_cache=v_cache,
+                default_type="EVENTO",
+                default_subtype="In-Game Event",
+                image_url=page_imgs.get(p_title)
+            )
+            if parsed:
+                fandom_items.append(parsed)
+
     ntebuild_items = scrape_nte_ntebuild()
 
     nte_season_img = next((ev["imageUrl"] for ev in fandom_items + ntebuild_items if ev.get("imageUrl")), None)

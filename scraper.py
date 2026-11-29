@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 HEADERS = {
-    "User-Agent": "GachaEventTrackerBot/1.9 (Android personal tracker; MediaWiki API)"
+    "User-Agent": "GachaEventTrackerBot/2.0 (Android personal tracker; MediaWiki API)"
 }
 
 BROWSER_HEADERS = {
@@ -16,19 +16,15 @@ BROWSER_HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-GAME_COLORS = {
-    "hsr": "#5C6BC0",
-    "zzz": "#FF7043",
-    "wuwa": "#26A69A",
-    "gi": "#AB47BC",
-}
-
 GAMES_CATALOG = [
     {"id": "hsr", "name": "Honkai: Star Rail", "shortName": "HSR", "colorHex": "#5C6BC0"},
     {"id": "zzz", "name": "Zenless Zone Zero", "shortName": "ZZZ", "colorHex": "#FF7043"},
     {"id": "wuwa", "name": "Wuthering Waves", "shortName": "WuWa", "colorHex": "#26A69A"},
     {"id": "gi", "name": "Genshin Impact", "shortName": "GI", "colorHex": "#AB47BC"},
+    {"id": "endfield", "name": "Arknights: Endfield", "shortName": "Endfield", "colorHex": "#FBC02D"},
 ]
+
+GAME_COLORS = {g["id"]: g["colorHex"] for g in GAMES_CATALOG}
 
 IGNORED_KEYWORDS = ("social media", "fan art", "fanart", "community event")
 
@@ -37,6 +33,13 @@ GENERIC_GAME8_LABELS = {
     "time", "availability", "release date", "start & end", "event period",
     "active period", "reset schedule", "cycle", "current cycle", "patch duration",
     "banner duration", "endgame duration", "schedule & duration"
+}
+
+MONTH_MAP = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6,
+    "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
 }
 
 DATE_FORMATS = [
@@ -101,10 +104,12 @@ def clean_wikitext_value(raw_val: str) -> str:
     return re.sub(r"\s+", " ", val).strip()
 
 
-def normalize_image_url(url: Optional[str]) -> Optional[str]:
+def normalize_image_url(url: Optional[str], base_url: str = "") -> Optional[str]:
     if not url:
         return None
     u = url.strip()
+    if u.startswith("/") and base_url:
+        u = base_url.rstrip("/") + u
     if not u.startswith("http"):
         return None
     if "data:image" in u or "spacer" in u.lower():
@@ -114,22 +119,22 @@ def normalize_image_url(url: Optional[str]) -> Optional[str]:
     return u
 
 
-def extract_img_from_html_node(node) -> Optional[str]:
+def extract_img_from_html_node(node, base_url: str = "") -> Optional[str]:
     if not node:
         return None
     for img in node.select("img"):
         src = img.get("data-src") or img.get("data-image-name") or img.get("src") or ""
-        if not src.startswith("http"):
+        norm = normalize_image_url(src, base_url=base_url)
+        if not norm:
             continue
-        low = src.lower()
+        low = norm.lower()
         if any(skip in low for skip in ("1x1", "spacer", "blank", "item_primogem", "item_stellar_jade", "polychrome")):
             continue
-        return normalize_image_url(src)
+        return norm
     return None
 
 
 def extract_infobox_image_filename(wikitext: str) -> Optional[str]:
-    """Busca |image = Nombre.png o la primera imagen dentro de un <gallery> de infobox."""
     m = re.search(
         r"\|\s*(?:image|image1|banner|header|cover)\s*=\s*(.+?)(?=\n\s*\||\n\s*\}\}|\Z)",
         wikitext,
@@ -146,7 +151,6 @@ def extract_infobox_image_filename(wikitext: str) -> Optional[str]:
 
 
 def fetch_fandom_file_urls(api_url: str, file_titles: list[str]) -> dict[str, str]:
-    """Convierte nombres 'File:Banner.png' en URLs CDN reales de 450px en lote."""
     result = {}
     unique_files = list(dict.fromkeys([f for f in file_titles if f]))
     for i in range(0, len(unique_files), 40):
@@ -178,7 +182,6 @@ def fetch_fandom_file_urls(api_url: str, file_titles: list[str]) -> dict[str, st
 
 
 def fetch_page_thumbnails(api_url: str, page_titles: list[str]) -> dict[str, str]:
-    """Fallback con prop=pageimages para páginas que no tienen |image= explícito."""
     result = {}
     unique_pages = list(dict.fromkeys([p for p in page_titles if p]))
     for i in range(0, len(unique_pages), 40):
@@ -217,6 +220,7 @@ def detect_types(
     combined = f"{title} {raw_type_hint}".lower()
     wt_head = clean_wikitext_value(wikitext[:2500]).lower()
 
+    # 1. Endgame específico por juego
     if "memory of chaos" in combined or "forgotten hall" in combined:
         return ("ENDGAME", "Memory of Chaos")
     if "pure fiction" in combined:
@@ -251,11 +255,35 @@ def detect_types(
     if "stygian onslaught" in combined:
         return ("ENDGAME", "Stygian Onslaught")
 
-    if any(k in combined for k in ("nameless honor", "new eridu city fund", "pioneer podcast", "gnostic hymn", "battle pass")):
+    # Endfield Endgame
+    if "contingency contract" in combined:
+        return ("ENDGAME", "Contingency Contract")
+    if "echoes of war" in combined:
+        return ("ENDGAME", "Echoes of War")
+    if "umbral monument" in combined or "monumental revelation" in combined:
+        return ("ENDGAME", "Umbral Monument")
+
+    # 2. Eventos especiales
+    if any(k in combined for k in (
+        "nameless honor", "new eridu city fund", "pioneer podcast",
+        "gnostic hymn", "protocol pass", "battle pass"
+    )):
         return ("EVENTO", "Battle Pass")
-    if any(k in combined for k in ("aptitude showcase", "test run", "ascendant aces")):
+    if any(k in combined for k in ("aptitude showcase", "test run", "ascendant aces", "combat drills", "operator trial")):
         return ("EVENTO", "Character Trial")
 
+    # 3. Banners específicos
+    # Endfield
+    if "re-factor headhunting" in combined:
+        return ("BANNER", "RE-Factor Headhunting")
+    if "chartered headhunting" in combined:
+        return ("BANNER", "Chartered Headhunting")
+    if "re-factor issue" in combined:
+        return ("BANNER", "RE-Factor Issue")
+    if "arsenal issue" in combined:
+        return ("BANNER", "Arsenal Issue")
+
+    # ZZZ
     if default_type == "BANNER" or "is a w-engine channel" in wt_head or "w-engine channel" in combined:
         if "w-engine" in combined or "w-engine channel" in wt_head:
             return ("BANNER", "W-Engine Channel")
@@ -268,6 +296,7 @@ def detect_types(
     if "bangboo channel" in combined or "bangboo channel" in wt_head:
         return ("BANNER", "Bangboo Channel")
 
+    # GI
     if "weapon event wish" in wt_head or "epitome invocation" in combined or "weapon event wish" in combined:
         return ("BANNER", "Weapon Event Wish")
     if "chronicled wish" in wt_head or "chronicled wish" in combined:
@@ -275,6 +304,7 @@ def detect_types(
     if "character event wish" in wt_head or "character event wish" in combined:
         return ("BANNER", "Character Event Wish")
 
+    # HSR
     if "light cone event warp" in wt_head or "light cone event warp" in combined:
         return ("BANNER", "Light Cone Event Warp")
     if "character event warp" in wt_head or "character event warp" in combined:
@@ -282,17 +312,21 @@ def detect_types(
     if "collaboration warp" in wt_head or "collaboration warp" in combined:
         return ("BANNER", "Collaboration Warp")
 
+    # WuWa
     if "featured weapon convene" in wt_head or "absolute pulsation" in combined or "weapon convene" in combined:
         return ("BANNER", "Featured Weapon Convene")
     if "featured resonator convene" in wt_head or "resonator convene" in combined:
         return ("BANNER", "Featured Resonator Convene")
 
+    # 4. Subtipos de eventos
     if "final callback" in combined or "audition stage" in combined:
         return ("EVENTO", "Audition Stage")
     if "check-in" in combined or "check in" in combined:
         return ("EVENTO", "Check-In")
-    if any(k in combined for k in ("login", "7-day", "gift of odyssey", "all-new program", "gifts of ", "gift of melodic")):
+    if any(k in combined for k in ("login", "7-day", "sign-in", "gift of odyssey", "all-new program", "gifts of ", "gift of melodic")):
         return ("EVENTO", "Login Event")
+    if "sanity supply" in combined:
+        return ("EVENTO", "Sanity Supply")
     if "web" in combined or "web event" in wt_head:
         return ("EVENTO", "Web Event")
     if "collaboration" in combined or "collab" in combined:
@@ -380,6 +414,23 @@ def parse_datetime_value(
     return (iso_base, "SERVER_TIME")
 
 
+def infer_years_for_month_day_range(m1_name: str, m2_name: str) -> tuple[int, int]:
+    """Maneja cruces de año como 'Nov 24 – Jan 6' o 'Jan 5 – Jan 20' vistos en diciembre."""
+    now_utc = datetime.now(timezone.utc)
+    base_year = now_utc.year
+    m1 = MONTH_MAP.get(m1_name.lower().strip("."), now_utc.month)
+    m2 = MONTH_MAP.get(m2_name.lower().strip("."), now_utc.month)
+
+    start_year = base_year
+    if now_utc.month >= 11 and m1 <= 2:
+        start_year = base_year + 1
+    elif now_utc.month <= 2 and m1 >= 11:
+        start_year = base_year - 1
+
+    end_year = start_year + 1 if m2 < m1 else start_year
+    return start_year, end_year
+
+
 def parse_date_range(text: str) -> Optional[tuple[str, str]]:
     s = re.sub(r"\s+", " ", text).strip()
     s = re.sub(r"^(?:event duration|duration|period|schedule|date|time)\s*:\s*", "", s, flags=re.IGNORECASE)
@@ -397,13 +448,14 @@ def parse_date_range(text: str) -> Optional[tuple[str, str]]:
         year = m_short_yr.group(3)
         return f"{m_short_yr.group(1)}, {year}", f"{m_short_yr.group(2)}, {year}"
 
+    # Formato sin año con soporte de cruce de año ("Nov 24 – Jan 6")
     m_no_yr = re.search(
-        r"\b([A-Za-z]{3,9}\.?\s+\d{1,2})\s*[–—~-]\s*([A-Za-z]{3,9}\.?\s+\d{1,2})\b",
+        r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[–—~-]\s*([A-Za-z]{3,9})\.?\s+(\d{1,2})\b",
         s
     )
-    if m_no_yr:
-        yr = datetime.now(timezone.utc).year
-        return f"{m_no_yr.group(1)}, {yr}", f"{m_no_yr.group(2)}, {yr}"
+    if m_no_yr and m_no_yr.group(1).lower() in MONTH_MAP and m_no_yr.group(3).lower() in MONTH_MAP:
+        y1, y2 = infer_years_for_month_day_range(m_no_yr.group(1), m_no_yr.group(3))
+        return f"{m_no_yr.group(1)} {m_no_yr.group(2)}, {y1}", f"{m_no_yr.group(3)} {m_no_yr.group(4)}, {y2}"
 
     m_num_no_yr = re.search(r"\b(\d{1,2}/\d{1,2})\s*[–—~-]\s*(\d{1,2}/\d{1,2})\b", s)
     if m_num_no_yr:
@@ -658,16 +710,11 @@ def parse_infobox_event(
 
 
 def resolve_images_for_pages(api_url: str, wikitexts: dict[str, str]) -> dict[str, str]:
-    """Obtiene la mejor URL de imagen para cada página (infobox |image= o pageimages)."""
     page_to_file: dict[str, str] = {}
-    pages_without_file: list[str] = []
-
     for title, wt in wikitexts.items():
         fname = extract_infobox_image_filename(wt)
         if fname:
             page_to_file[title] = fname
-        else:
-            pages_without_file.append(title)
 
     file_urls = fetch_fandom_file_urls(api_url, list(page_to_file.values()))
     thumb_urls = fetch_page_thumbnails(api_url, list(wikitexts.keys()))
@@ -925,7 +972,6 @@ def scrape_standard_fandom(
 
     result = list(deduped.values())
 
-    # Imagen de temporada por defecto para eventos que no tenían imagen propia
     if not season_image:
         for ev in result:
             if ev.get("type") == "BANNER" and ev.get("imageUrl"):
@@ -988,7 +1034,6 @@ def scrape_wuwa_game8() -> list[dict]:
                         if any(skip in heading_low for skip in ("permanent", "past", "ended", "archive", "previous", "history", "reward")):
                             continue
 
-                        # En Game8 la imagen suele estar justo arriba de la mini-tabla o dentro de ella
                         heading_img = None
                         if prev_heading:
                             nxt_img = prev_heading.find_next("img")
@@ -1075,6 +1120,154 @@ def scrape_wuwa_game8() -> list[dict]:
     return events
 
 
+# ==========================================
+# ARKNIGHTS: ENDFIELD (ENDFIELDTOOLS.DEV)
+# ==========================================
+
+def scrape_endfield() -> list[dict]:
+    base_url = "https://endfieldtools.dev"
+    events_map: dict[tuple[str, str], dict] = {}
+    season_img = "https://endfieldtools.dev/assets/images/news/endfield-1-7/key-art.webp"
+
+    try:
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled"]
+            )
+            context = browser.new_context(
+                user_agent=BROWSER_HEADERS["User-Agent"],
+                viewport={"width": 1280, "height": 900},
+                locale="en-US"
+            )
+            page = context.new_page()
+
+            # Intentamos /events y si redirige o no aparece contenido, buscamos el link desde la home
+            loaded = False
+            for target in (f"{base_url}/events", base_url):
+                try:
+                    page.goto(target, wait_until="domcontentloaded", timeout=35000)
+                    page.wait_for_timeout(2500)
+                    body_txt = page.inner_text("body")
+                    if "Live now" in body_txt or "Headhunting" in body_txt:
+                        loaded = True
+                        break
+                    # Si estamos en home, buscamos enlace a Event Calendar / Events
+                    link = page.locator("a:has-text('Event Calendar'), a:has-text('Events')").first
+                    if link.count() > 0:
+                        link.click()
+                        page.wait_for_timeout(2500)
+                        loaded = True
+                        break
+                except Exception as nav_err:
+                    print(f"[ENDFIELD] Aviso navegando {target}: {nav_err}")
+
+            if not loaded:
+                browser.close()
+                return []
+
+            html = page.content()
+            browser.close()
+
+        soup = BeautifulSoup(html, "html.parser")
+
+        # Buscamos los contenedores de tarjeta más internos que tengan rango de fechas válido
+        candidate_nodes = []
+        for el in soup.find_all(["a", "div", "li"]):
+            txt = el.get_text(" ", strip=True)
+            if not (25 <= len(txt) <= 260):
+                continue
+            if "permanent" in txt.lower() or "past versions" in txt.lower():
+                continue
+            if not any(kw in txt.lower() for kw in ("ends in", "starts in", " – ", " - ")):
+                continue
+            # Evitamos contenedores padres que envuelven múltiples tarjetas
+            child_has_range = any(
+                c != el and parse_date_range(c.get_text(" ", strip=True))
+                and parse_datetime_value(parse_date_range(c.get_text(" ", strip=True))[0])
+                and parse_datetime_value(parse_date_range(c.get_text(" ", strip=True))[1])
+                for c in el.find_all(["a", "div", "li"])
+            )
+            if not child_has_range:
+                candidate_nodes.append(el)
+
+        for node in candidate_nodes:
+            strings = [s.strip() for s in node.stripped_strings if s.strip()]
+            if len(strings) < 3:
+                continue
+
+            # Ubicamos el fragmento con el rango de fechas
+            date_idx = -1
+            dr = None
+            for idx, part in enumerate(strings):
+                if "–" in part or " - " in part:
+                    maybe_dr = parse_date_range(part)
+                    if maybe_dr and parse_datetime_value(maybe_dr[0]) and parse_datetime_value(maybe_dr[1]):
+                        date_idx = idx
+                        dr = maybe_dr
+                        break
+
+            if not dr or date_idx < 2:
+                continue
+
+            s_val = parse_datetime_value(dr[0], default_time="12:00:00")
+            e_val = parse_datetime_value(dr[1], default_time="03:59:00")
+            if not (s_val and e_val) or not is_relevant_window(e_val[0]):
+                continue
+
+            # Estructura típica de EndfieldTools: [countdown, categoría, título, (subtítulo opcional), fecha]
+            body_parts = strings[:date_idx]
+            if re.match(r"^(?:in\s+)?\d+\s+(?:days?|hours?|mins?)$", body_parts[0], re.IGNORECASE):
+                body_parts = body_parts[1:]
+
+            if len(body_parts) >= 2:
+                category_raw = body_parts[0]
+                title_raw = body_parts[1]
+                extra_sub = body_parts[2] if len(body_parts) >= 3 else ""
+            else:
+                category_raw = ""
+                title_raw = body_parts[0]
+                extra_sub = ""
+
+            if not title_raw or should_ignore(f"{title_raw} {category_raw}"):
+                continue
+
+            # Si trae nombre del operador/arma destacada (ej. "Gilberta", "Kay"), lo sumamos al título
+            if extra_sub and extra_sub.lower() not in title_raw.lower() and len(extra_sub) <= 32:
+                full_title = f"{title_raw} ({extra_sub})"
+            else:
+                full_title = title_raw
+
+            ev_type, sub_type = detect_types(
+                full_title,
+                category_raw,
+                default_type="EVENTO",
+                default_subtype=category_raw or "In-Game Event"
+            )
+
+            img_url = extract_img_from_html_node(node, base_url=base_url) or season_img
+            key = (title_raw.lower(), s_val[0][:10])
+            events_map[key] = {
+                "id": f"endfield-{slugify(title_raw)}-{s_val[0][:10]}",
+                "gameId": "endfield",
+                "title": full_title,
+                "type": ev_type,
+                "subType": sub_type,
+                "startRaw": s_val[0],
+                "startMode": s_val[1],
+                "endRaw": e_val[0],
+                "endMode": e_val[1],
+                "colorHex": GAME_COLORS["endfield"],
+                "imageUrl": img_url
+            }
+
+        print(f"[ENDFIELD] Eventos capturados: {len(events_map)}")
+    except Exception as e:
+        print(f"[ENDFIELD] Error Playwright: {e}")
+
+    return list(events_map.values())
+
+
 def scrape_hsr() -> list[dict]:
     return scrape_standard_fandom(
         game_id="hsr",
@@ -1112,7 +1305,6 @@ def scrape_wuwa() -> list[dict]:
     )
     game8_items = scrape_wuwa_game8()
 
-    # Imagen de temporada desde los banners de Fandom para los eventos de Game8 que no tengan foto
     wuwa_season_img = next((ev["imageUrl"] for ev in fandom_items if ev.get("imageUrl")), None)
 
     combined: dict[tuple[str, str], dict] = {}
@@ -1280,6 +1472,7 @@ def main():
         ("zzz", scrape_zzz),
         ("wuwa", scrape_wuwa),
         ("gi", scrape_gi),
+        ("endfield", scrape_endfield),
     ):
         try:
             items = scraper_fn()

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:59:09Z",
+  "updatedAt": "2026-11-30T17:43:13Z",
   "games": [
     {
       "id": "hsr",
@@ -339,19 +339,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/0c/Test_Run_2026-11-04.png/revision/latest/scale-to-width-down/450?cb=20261124140901"
     },
     {
-      "id": "gi-battle-pass-sacred-spirit-chronicle",
-      "gameId": "gi",
-      "title": "Battle Pass: Sacred Spirit Chronicle",
-      "type": "EVENTO",
-      "subType": "Battle Pass",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Battle_Pass_Sacred_Spirit_Chronicle.png/revision/latest/scale-to-width-down/450?cb=20261102162926"
-    },
-    {
       "id": "gi-miliastra-pass-2026-11-04",
       "gameId": "gi",
       "title": "Miliastra Pass",
@@ -363,6 +350,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/43/Chronicle_of_Polyphony.png/revision/latest/scale-to-width-down/450?cb=20261106032800"
+    },
+    {
+      "id": "gi-battle-pass-sacred-spirit-chronicle",
+      "gameId": "gi",
+      "title": "Battle Pass: Sacred Spirit Chronicle",
+      "type": "EVENTO",
+      "subType": "Battle Pass",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-14T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Battle_Pass_Sacred_Spirit_Chronicle.png/revision/latest/scale-to-width-down/450?cb=20261102162926"
     },
     {
       "id": "gi-the-forge-realm-s-temper-2026-11-04",
@@ -378,19 +378,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/The_Forge_Realm%27s_Temper_Endless_Swarm_2026-11-04.png/revision/latest/scale-to-width-down/450?cb=20261102041925"
     },
     {
-      "id": "gi-encounter-interlude-of-the-long-journey-event",
-      "gameId": "gi",
-      "title": "Encounter: Interlude of the Long Journey (Event)",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/de/Encounter_Interlude_of_the_Long_Journey.png/revision/latest/scale-to-width-down/450?cb=20261102042059"
-    },
-    {
       "id": "gi-hour-of-ruin-event",
       "gameId": "gi",
       "title": "Hour of Ruin (Event)",
@@ -402,6 +389,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Hour_of_Ruin_Event.png/revision/latest/scale-to-width-down/450?cb=20261102042244"
+    },
+    {
+      "id": "gi-encounter-interlude-of-the-long-journey-event",
+      "gameId": "gi",
+      "title": "Encounter: Interlude of the Long Journey (Event)",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-15T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/de/Encounter_Interlude_of_the_Long_Journey.png/revision/latest/scale-to-width-down/450?cb=20261102042059"
     },
     {
       "id": "gi-the-grand-defense-defy-the-unjust-judgment",
@@ -1103,7 +1103,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
     },
     {
       "id": "nte-fandom-city-logistics",
@@ -1132,6 +1132,19 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/ee/Hunter%27s_Crucible_Icon.png/revision/latest?cb=20261112032039"
     },
     {
+      "id": "nte-fandom-offline-equations",
+      "gameId": "nte",
+      "title": "Offline Equations",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/8/83/Offline_Equations.jpg/revision/latest/scale-to-width-down/450?cb=20261130142627"
+    },
+    {
       "id": "nte-fandom-tycoon-s-deck",
       "gameId": "nte",
       "title": "Tycoon's Deck",
@@ -1142,7 +1155,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
     },
     {
       "id": "nte-banner-elyms-2026-11-11",
@@ -1181,7 +1194,20 @@
       "endRaw": "2026-12-03T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
+    },
+    {
+      "id": "nte-encryption-special-2026-12-02",
+      "gameId": "nte",
+      "title": "Encryption Special",
+      "type": "BANNER",
+      "subType": "Arc Research Program",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
     },
     {
       "id": "nte-offline-equations-2026-12-02",
@@ -1194,7 +1220,20 @@
       "endRaw": "2026-12-23T05:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/8/83/Offline_Equations.jpg/revision/latest/scale-to-width-down/450?cb=20261130142627"
+    },
+    {
+      "id": "nte-pursuit-special-2026-12-02",
+      "gameId": "nte",
+      "title": "Pursuit Special",
+      "type": "BANNER",
+      "subType": "Arc Research Program",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/e1/Pursuit_Special_20261202.jpg/revision/latest/scale-to-width-down/450?cb=20261130145122"
     },
     {
       "id": "nte-banner-exe-2026-12-02",
@@ -1233,7 +1272,7 @@
       "endRaw": "2026-12-17T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
     },
     {
       "id": "nte-beyond-the-rails-2026-12-17",
@@ -1246,7 +1285,7 @@
       "endRaw": "2026-12-31T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
     },
     {
       "id": "wuwa-g8-ascendant-aces-2026-11-12",
@@ -1652,19 +1691,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/fc/Event_Threshold_Simulation_Myriad_Endgame.png/revision/latest/scale-to-width-down/450?cb=20260208161229"
     },
     {
-      "id": "zzz-angels-support-operation",
-      "gameId": "zzz",
-      "title": "Angels Support Operation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-09-09T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d1/Event_Angels_Support_Operation.png/revision/latest/scale-to-width-down/450?cb=20260908095710"
-    },
-    {
       "id": "zzz-all-new-program-2026-10-21",
       "gameId": "zzz",
       "title": "All-New Program",
@@ -1691,32 +1717,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
     },
     {
-      "id": "zzz-new-eridu-city-fund-2026-10-21",
-      "gameId": "zzz",
-      "title": "New Eridu City Fund",
-      "type": "EVENTO",
-      "subType": "Battle Pass",
-      "startRaw": "2026-10-21T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/New_Eridu_City_Fund.png/revision/latest?cb=20240705042523"
-    },
-    {
-      "id": "zzz-spooky-funhouse-tales",
-      "gameId": "zzz",
-      "title": "Spooky Funhouse Tales",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-10-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d7/Event_Spooky_Funhouse_Tales.png/revision/latest/scale-to-width-down/450?cb=20261020071327"
-    },
-    {
       "id": "zzz-enigma-of-the-labyrinth-spooky-trial",
       "gameId": "zzz",
       "title": "Enigma of the Labyrinth: Spooky Trial",
@@ -1741,19 +1741,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/ca/Event_En-Nah_Into_Your_Lap_3.3.png/revision/latest/scale-to-width-down/450?cb=20261112105101"
-    },
-    {
-      "id": "zzz-trails-of-the-hobbling-crow",
-      "gameId": "zzz",
-      "title": "Trails of the Hobbling Crow",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/9c/Event_Trails_of_the_Hobbling_Crow.png/revision/latest/scale-to-width-down/450?cb=20261112104939"
     },
     {
       "id": "zzz-answers-in-the-wind-2026-11-11",
@@ -1821,19 +1808,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/75/Event_The_Final_Callback_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104722"
     },
     {
-      "id": "zzz-repair-drifting-art",
-      "gameId": "zzz",
-      "title": "Repair! Drifting Art",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-16T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2e/Event_Repair%21_Drifting_Art.png/revision/latest/scale-to-width-down/450?cb=20261113100645"
-    },
-    {
       "id": "zzz-deadly-assault-2026-11-20",
       "gameId": "zzz",
       "title": "Deadly Assault",
@@ -1858,19 +1832,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
-    },
-    {
-      "id": "zzz-data-bounty-combat-simulation-2026-11-25",
-      "gameId": "zzz",
-      "title": "Data Bounty: Combat Simulation",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-11-25T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/72/Event_Data_Bounty_Combat_Simulation.png/revision/latest/scale-to-width-down/450?cb=20241225045216"
     },
     {
       "id": "zzz-shiyu-defense-critical-node-2026-11-27",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:43:13Z",
+  "updatedAt": "2026-12-01T08:04:38Z",
   "games": [
     {
       "id": "hsr",
@@ -625,19 +625,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f9/Harmonious_Abundance_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133705"
     },
     {
-      "id": "gi-names-forged-beneath-blazing-skies-2026-11-24",
-      "gameId": "gi",
-      "title": "Names Forged Beneath Blazing Skies",
-      "type": "BANNER",
-      "subType": "Chronicled Wish",
-      "startRaw": "2026-11-24T18:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/df/Names_Forged_Beneath_Blazing_Skies_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133712"
-    },
-    {
       "id": "gi-ya-hoho-compendium-2026-11-24",
       "gameId": "gi",
       "title": "Ya-hoho! Compendium",
@@ -649,6 +636,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c8/Ya-hoho%21_Compendium_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133708"
+    },
+    {
+      "id": "gi-names-forged-beneath-blazing-skies-2026-11-24",
+      "gameId": "gi",
+      "title": "Names Forged Beneath Blazing Skies",
+      "type": "BANNER",
+      "subType": "Chronicled Wish",
+      "startRaw": "2026-11-24T18:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-15T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/df/Names_Forged_Beneath_Blazing_Skies_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133712"
     },
     {
       "id": "gi-frames-of-fierce-splendor",
@@ -685,6 +685,19 @@
       "startRaw": "2026-11-30T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-14T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Epitome_Invocation_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133710"
+    },
+    {
+      "id": "gi-imaginarium-theater-seasons-2026-12-01",
+      "gameId": "gi",
+      "title": "Imaginarium Theater",
+      "type": "ENDGAME",
+      "subType": "Imaginarium Theater",
+      "startRaw": "2026-12-01T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-01T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Epitome_Invocation_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133710"
@@ -1870,7 +1883,7 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/82/Dragonfire_Mirage_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261201054331"
     },
     {
       "id": "zzz-iridescent-starsong-2026-12-02",
@@ -1883,7 +1896,20 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/3f/Iridescent_Starsong_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261201054350"
+    },
+    {
+      "id": "zzz-lost-in-a-theatrical-dream",
+      "gameId": "zzz",
+      "title": "Lost in a Theatrical Dream",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-12T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/39/Event_Lost_in_a_Theatrical_Dream.png/revision/latest/scale-to-width-down/450?cb=20261201060000"
     },
     {
       "id": "zzz-radiant-timbre-2026-12-02",
@@ -1891,6 +1917,19 @@
       "title": "Radiant Timbre",
       "type": "BANNER",
       "subType": "Exclusive Channel",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-12T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+    },
+    {
+      "id": "zzz-the-final-callback-2026-12-02",
+      "gameId": "zzz",
+      "title": "The Final Callback",
+      "type": "EVENTO",
+      "subType": "Audition Stage",
       "startRaw": "2026-12-02T11:00:00+08:00",
       "startMode": "GLOBAL",
       "endRaw": "2027-01-12T14:59:59",

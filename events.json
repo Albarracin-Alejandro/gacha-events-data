@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:04:38Z",
+  "updatedAt": "2026-12-02T09:44:02Z",
   "games": [
     {
       "id": "hsr",
@@ -51,19 +51,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/itemicon/wpn_claym_0018.png"
-    },
-    {
-      "id": "endfield-contingency-contract-indigo-experimental-operation-2026-11-05",
-      "gameId": "endfield",
-      "title": "Contingency Contract: Indigo Experimental Operation",
-      "type": "ENDGAME",
-      "subType": "Contingency Contract",
-      "startRaw": "2026-11-05T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-02T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_contingency_new.png"
     },
     {
       "id": "endfield-to-every-wish-adrift-2026-11-24",
@@ -1116,7 +1103,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
       "id": "nte-fandom-city-logistics",
@@ -1168,33 +1155,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
-    },
-    {
-      "id": "nte-banner-elyms-2026-11-11",
-      "gameId": "nte",
-      "title": "Elyms (Limited Board)",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-banner-shinku-2026-11-11",
-      "gameId": "nte",
-      "title": "Shinku (Limited Board)",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
       "id": "nte-beyond-the-rails-2026-11-19",
@@ -1207,46 +1168,7 @@
       "endRaw": "2026-12-03T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
-    },
-    {
-      "id": "nte-encryption-special-2026-12-02",
-      "gameId": "nte",
-      "title": "Encryption Special",
-      "type": "BANNER",
-      "subType": "Arc Research Program",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
-    },
-    {
-      "id": "nte-offline-equations-2026-12-02",
-      "gameId": "nte",
-      "title": "Offline Equations",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/8/83/Offline_Equations.jpg/revision/latest/scale-to-width-down/450?cb=20261130142627"
-    },
-    {
-      "id": "nte-pursuit-special-2026-12-02",
-      "gameId": "nte",
-      "title": "Pursuit Special",
-      "type": "BANNER",
-      "subType": "Arc Research Program",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/e1/Pursuit_Special_20261202.jpg/revision/latest/scale-to-width-down/450?cb=20261130145122"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
       "id": "nte-banner-exe-2026-12-02",
@@ -1285,7 +1207,7 @@
       "endRaw": "2026-12-17T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
       "id": "nte-beyond-the-rails-2026-12-17",
@@ -1298,7 +1220,7 @@
       "endRaw": "2026-12-31T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/2/2a/Encryption_Special.jpg/revision/latest/scale-to-width-down/450?cb=20261130173207"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
       "id": "wuwa-g8-ascendant-aces-2026-11-12",
@@ -1704,19 +1626,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/fc/Event_Threshold_Simulation_Myriad_Endgame.png/revision/latest/scale-to-width-down/450?cb=20260208161229"
     },
     {
-      "id": "zzz-all-new-program-2026-10-21",
-      "gameId": "zzz",
-      "title": "All-New Program",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-10-21T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-01T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/fc/Event_All-New_Program_3.3.png/revision/latest/scale-to-width-down/450?cb=20261020070801"
-    },
-    {
       "id": "zzz-annihilation-simulacrum-2026-10-21",
       "gameId": "zzz",
       "title": "Annihilation Simulacrum",
@@ -1727,124 +1636,7 @@
       "endRaw": "2027-02-28T06:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
-    },
-    {
-      "id": "zzz-enigma-of-the-labyrinth-spooky-trial",
-      "gameId": "zzz",
-      "title": "Enigma of the Labyrinth: Spooky Trial",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-10-22T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T11:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
-    },
-    {
-      "id": "zzz-en-nah-into-your-lap-2026-11-11",
-      "gameId": "zzz",
-      "title": "\"En-Nah\" Into Your Lap",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/ca/Event_En-Nah_Into_Your_Lap_3.3.png/revision/latest/scale-to-width-down/450?cb=20261112105101"
-    },
-    {
-      "id": "zzz-answers-in-the-wind-2026-11-11",
-      "gameId": "zzz",
-      "title": "Answers in the Wind",
-      "type": "BANNER",
-      "subType": "Exclusive Channel",
-      "startRaw": "2026-11-11T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
-    },
-    {
-      "id": "zzz-chief-sidekick-2026-11-11",
-      "gameId": "zzz",
-      "title": "Chief Sidekick",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2026-11-11T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f3/Chief_Sidekick_2026-07-08.png/revision/latest/scale-to-width-down/450?cb=20260706045006"
-    },
-    {
-      "id": "zzz-incarcerating-grip-2026-11-11",
-      "gameId": "zzz",
-      "title": "Incarcerating Grip",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2026-11-11T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b8/Incarcerating_Grip_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112105149"
-    },
-    {
-      "id": "zzz-outlier-of-prodigies-2026-11-11",
-      "gameId": "zzz",
-      "title": "Outlier of Prodigies",
-      "type": "BANNER",
-      "subType": "Exclusive Channel",
-      "startRaw": "2026-11-11T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a8/Outlier_of_Prodigies_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104811"
-    },
-    {
-      "id": "zzz-the-final-callback-2026-11-11",
-      "gameId": "zzz",
-      "title": "The Final Callback",
-      "type": "EVENTO",
-      "subType": "Audition Stage",
-      "startRaw": "2026-11-11T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/75/Event_The_Final_Callback_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104722"
-    },
-    {
-      "id": "zzz-deadly-assault-2026-11-20",
-      "gameId": "zzz",
-      "title": "Deadly Assault",
-      "type": "ENDGAME",
-      "subType": "Deadly Assault",
-      "startRaw": "2026-11-20T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-02T03:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/8a/Event_Deadly_Assault.png/revision/latest/scale-to-width-down/450?cb=20250422192918"
-    },
-    {
-      "id": "zzz-the-final-battle-before-dawn",
-      "gameId": "zzz",
-      "title": "The Final Battle Before Dawn",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-20T19:30:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-01T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     },
     {
       "id": "zzz-shiyu-defense-critical-node-2026-11-27",
@@ -1860,6 +1652,19 @@
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/6a/Shiyu_Defense_Critical_Node.png/revision/latest?cb=20240901202649"
     },
     {
+      "id": "zzz-all-new-program-2026-12-02",
+      "gameId": "zzz",
+      "title": "All-New Program",
+      "type": "EVENTO",
+      "subType": "Login Event",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-12T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/ce/Event_All-New_Program_3.4.png/revision/latest/scale-to-width-down/450?cb=20261201090038"
+    },
+    {
       "id": "zzz-burning-night-into-day-2026-12-02",
       "gameId": "zzz",
       "title": "Burning Night Into Day",
@@ -1870,7 +1675,7 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     },
     {
       "id": "zzz-dragonfire-mirage-2026-12-02",
@@ -1922,7 +1727,7 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Radiant_Timbre_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061201"
     },
     {
       "id": "zzz-the-final-callback-2026-12-02",
@@ -1935,7 +1740,7 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/21/Event_The_Final_Callback_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061204"
     },
     {
       "id": "zzz-final-act-s-nocturne-2027-01-01",
@@ -1948,7 +1753,7 @@
       "endRaw": "2027-01-21T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     },
     {
       "id": "zzz-practiced-perfection-2027-01-01",
@@ -1961,7 +1766,7 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     },
     {
       "id": "zzz-requiem-araneae-2027-01-01",
@@ -1974,7 +1779,7 @@
       "endRaw": "2027-01-21T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     },
     {
       "id": "zzz-sworn-to-noble-courage-2027-01-01",
@@ -1987,7 +1792,7 @@
       "endRaw": "2027-01-12T14:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d9/Answers_in_the_Wind_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261112104646"
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:44:02Z",
+  "updatedAt": "2026-12-03T14:05:19Z",
   "games": [
     {
       "id": "hsr",
@@ -989,19 +989,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
-      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-16",
-      "gameId": "hsr",
-      "title": "Divergent Universe: Cyclical Extrapolation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-16T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-23T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
       "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-23",
       "gameId": "hsr",
       "title": "Divergent Universe: Cyclical Extrapolation",
@@ -1054,6 +1041,19 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
+      "id": "hsr-aptitude-showcase-2026-12-02",
+      "gameId": "hsr",
+      "title": "Aptitude Showcase",
+      "type": "EVENTO",
+      "subType": "Character Trial",
+      "startRaw": "2026-12-02T12:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-22T15:00:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/59/Aptitude_Showcase_-_Aeon_%E2%98%85_Aha%2C_Acheron%2C_Dan_Heng_%E2%80%A2_Imbibitor_Lunae%2C_Jing_Yuan%2C_Asta%2C_Lynx%2C_Yukong.png/revision/latest/scale-to-width-down/450?cb=20261202185800"
+    },
+    {
       "id": "hsr-coalesced-truths-2026-12-02",
       "gameId": "hsr",
       "title": "Coalesced Truths",
@@ -1064,7 +1064,7 @@
       "endRaw": "2026-12-22T15:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/23/Coalesced_Truths_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175439"
     },
     {
       "id": "hsr-indelible-coterie-2026-12-02",
@@ -1077,7 +1077,7 @@
       "endRaw": "2026-12-22T15:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/04/Indelible_Coterie_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175434"
     },
     {
       "id": "hsr-realm-of-the-strange-2026-12-11",
@@ -1106,7 +1106,7 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
-      "id": "nte-fandom-city-logistics",
+      "id": "nte-nb-city-logistics-2026-11-11",
       "gameId": "nte",
       "title": "City Logistics",
       "type": "EVENTO",
@@ -1116,7 +1116,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/b/b8/City_logistics.jpg/revision/latest/scale-to-width-down/450?cb=20261122163820"
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-fandom-hunter-s-crucible",
@@ -1158,6 +1158,32 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
+      "id": "nte-nb-circle-gifts-2026-11-11",
+      "gameId": "nte",
+      "title": "Circle Gifts",
+      "type": "EVENTO",
+      "subType": "Login Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-open-roads-ahead-2026-11-11",
+      "gameId": "nte",
+      "title": "Open Roads Ahead",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
       "id": "nte-beyond-the-rails-2026-11-19",
       "gameId": "nte",
       "title": "Beyond the Rails: 14",
@@ -1169,6 +1195,71 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+    },
+    {
+      "id": "nte-nb-full-tank-ahead-2026-11-19",
+      "gameId": "nte",
+      "title": "Full Tank Ahead",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-19T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-beyond-the-rails-frozen-circle-2026-11-19",
+      "gameId": "nte",
+      "title": "Beyond the Rails: Frozen Circle",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-11-19T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-03T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-gold-clash-2026-11-23",
+      "gameId": "nte",
+      "title": "Gold Clash",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-07T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-fishing-frenzy-2026-11-23",
+      "gameId": "nte",
+      "title": "Fishing Frenzy",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-tycoon-s-deck-2026-12-02",
+      "gameId": "nte",
+      "title": "Tycoon's Deck",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-02T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-banner-exe-2026-12-02",
@@ -1208,6 +1299,32 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+    },
+    {
+      "id": "nte-nb-fons-rush-2026-12-07",
+      "gameId": "nte",
+      "title": "Fons Rush",
+      "type": "EVENTO",
+      "subType": "Double Drops",
+      "startRaw": "2026-12-07T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-14T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-magic-lucky-flip-2026-12-10",
+      "gameId": "nte",
+      "title": "Magic Lucky Flip",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-10T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-beyond-the-rails-2026-12-17",
@@ -1286,19 +1403,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/9gunks5cf0ct0bwcvkhqpne6zyij"
     },
     {
       "id": "wuwa-absolute-pulsation-emerald-sentence-2026-11-12",
@@ -1405,37 +1509,11 @@
       "imageUrl": "https://img.game8.co/4442234/f5a43cc480bccb340eae836dec99eeff.png/show"
     },
     {
-      "id": "wuwa-g8-tower-of-adversity-2026-11-19",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-11-19T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4442234/f5a43cc480bccb340eae836dec99eeff.png/show"
-    },
-    {
       "id": "wuwa-g8-bountiful-crescendo-2026-11-26",
       "gameId": "wuwa",
       "title": "Bountiful Crescendo",
       "type": "EVENTO",
       "subType": "Double Drops",
-      "startRaw": "2026-11-26T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4275761/9da27892047354ac11aa10f31f884f89.png/show"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-11-26",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
       "startRaw": "2026-11-26T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-03T03:59:00",
@@ -1470,19 +1548,6 @@
       "imageUrl": "https://img.game8.co/3ikaz9fu3j1p8elw1hbj2799y5xb"
     },
     {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3ikaz9fu3j1p8elw1hbj2799y5xb"
-    },
-    {
       "id": "wuwa-absolute-pulsation-azure-oath-2026-12-03",
       "gameId": "wuwa",
       "title": "Absolute Pulsation: Azure Oath",
@@ -1493,7 +1558,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/a/ad/Absolute_Pulsation_Azure_Oath_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025140"
     },
     {
       "id": "wuwa-absolute-pulsation-firstlight-s-herald-2026-12-03",
@@ -1506,7 +1571,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d9/Absolute_Pulsation_Firstlight%27s_Herald_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025139"
     },
     {
       "id": "wuwa-absolute-pulsation-frostburn-2026-12-03",
@@ -1519,7 +1584,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/5/5f/Absolute_Pulsation_Frostburn_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025142"
     },
     {
       "id": "wuwa-blessings-from-dewy-winds-2026-12-03",
@@ -1532,7 +1597,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/1/10/Blessings_From_Dewy_Winds_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025141"
     },
     {
       "id": "wuwa-thousand-futures-mirrored-in-snow-2026-12-03",
@@ -1545,7 +1610,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/9/92/Thousand_Futures_Mirrored_in_Snow_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025138"
     },
     {
       "id": "wuwa-voices-on-azure-feathers-2026-12-03",
@@ -1558,7 +1623,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Voices_on_Azure_Feathers_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025137"
     },
     {
       "id": "wuwa-g8-whither-the-wind-2026-12-07",
@@ -1610,7 +1675,7 @@
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911899/3b40cee0af66739bc5031d74d6cfac4e.png/show"
+      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
     },
     {
       "id": "zzz-threshold-simulation-hard-mode-myriad-endgame",
@@ -1633,7 +1698,7 @@
       "subType": "Annihilation Simulacrum",
       "startRaw": "2026-10-21T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2027-02-28T06:00:00+08:00",
+      "endRaw": "2027-01-13T06:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#FF7043",
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"

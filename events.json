@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:05:19Z",
+  "updatedAt": "2026-12-04T09:23:56Z",
   "games": [
     {
       "id": "hsr",
@@ -326,19 +326,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/0c/Test_Run_2026-11-04.png/revision/latest/scale-to-width-down/450?cb=20261124140901"
     },
     {
-      "id": "gi-miliastra-pass-2026-11-04",
-      "gameId": "gi",
-      "title": "Miliastra Pass",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/43/Chronicle_of_Polyphony.png/revision/latest/scale-to-width-down/450?cb=20261106032800"
-    },
-    {
       "id": "gi-battle-pass-sacred-spirit-chronicle",
       "gameId": "gi",
       "title": "Battle Pass: Sacred Spirit Chronicle",
@@ -350,6 +337,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Battle_Pass_Sacred_Spirit_Chronicle.png/revision/latest/scale-to-width-down/450?cb=20261102162926"
+    },
+    {
+      "id": "gi-miliastra-pass-2026-11-04",
+      "gameId": "gi",
+      "title": "Miliastra Pass",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-14T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/43/Chronicle_of_Polyphony.png/revision/latest/scale-to-width-down/450?cb=20261106032800"
     },
     {
       "id": "gi-the-forge-realm-s-temper-2026-11-04",
@@ -365,19 +365,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/The_Forge_Realm%27s_Temper_Endless_Swarm_2026-11-04.png/revision/latest/scale-to-width-down/450?cb=20261102041925"
     },
     {
-      "id": "gi-hour-of-ruin-event",
-      "gameId": "gi",
-      "title": "Hour of Ruin (Event)",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Hour_of_Ruin_Event.png/revision/latest/scale-to-width-down/450?cb=20261102042244"
-    },
-    {
       "id": "gi-encounter-interlude-of-the-long-journey-event",
       "gameId": "gi",
       "title": "Encounter: Interlude of the Long Journey (Event)",
@@ -389,6 +376,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/de/Encounter_Interlude_of_the_Long_Journey.png/revision/latest/scale-to-width-down/450?cb=20261102042059"
+    },
+    {
+      "id": "gi-hour-of-ruin-event",
+      "gameId": "gi",
+      "title": "Hour of Ruin (Event)",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-15T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Hour_of_Ruin_Event.png/revision/latest/scale-to-width-down/450?cb=20261102042244"
     },
     {
       "id": "gi-the-grand-defense-defy-the-unjust-judgment",
@@ -674,7 +674,7 @@
       "endRaw": "2026-12-14T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Epitome_Invocation_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133710"
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/b/b8/Starlight_Voyage_Spontaneous_Composition.png/revision/latest/scale-to-width-down/450?cb=20261204045402"
     },
     {
       "id": "gi-imaginarium-theater-seasons-2026-12-01",
@@ -688,6 +688,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Epitome_Invocation_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133710"
+    },
+    {
+      "id": "gi-long-night",
+      "gameId": "gi",
+      "title": "Long Night",
+      "type": "EVENTO",
+      "subType": "Web Event",
+      "startRaw": "2026-12-04T12:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-15T23:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/9c/Long_Night.png/revision/latest/scale-to-width-down/450?cb=20261204042100"
     },
     {
       "id": "gi-ley-line-overflow-2026-12-07",
@@ -755,6 +768,123 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6c/Event_Come_With_Me%2C_Take_the_Journey_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111045412"
     },
     {
+      "id": "hsr-nameless-honor-2026-11-11",
+      "gameId": "hsr",
+      "title": "Nameless Honor",
+      "type": "EVENTO",
+      "subType": "Battle Pass",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-21T03:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Event_Nameless_Honor.png/revision/latest/scale-to-width-down/450?cb=20240325033859"
+    },
+    {
+      "id": "hsr-myriad-symphony",
+      "gameId": "hsr",
+      "title": "Myriad Symphony",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/ca/Event_Myriad_Symphony.png/revision/latest/scale-to-width-down/450?cb=20261111050751"
+    },
+    {
+      "id": "hsr-cosmic-aesthetics-phantasia-showstage",
+      "gameId": "hsr",
+      "title": "Cosmic Aesthetics: Phantasia Showstage",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/450?cb=20261111024315"
+    },
+    {
+      "id": "hsr-interastral-peace-gala-road-to-fame",
+      "gameId": "hsr",
+      "title": "Interastral Peace Gala: Road to Fame",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c7/Event_Interastral_Peace_Gala_Road_to_Fame.png/revision/latest/scale-to-width-down/450?cb=20261110211416"
+    },
+    {
+      "id": "hsr-the-fluffy-movie-overheated",
+      "gameId": "hsr",
+      "title": "The Fluffy Movie: Overheated",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
+    },
+    {
+      "id": "hsr-relic-recon-2026-11-11",
+      "gameId": "hsr",
+      "title": "Relic Recon",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ec/Event_Relic_Recon.png/revision/latest/scale-to-width-down/450?cb=20251105025213"
+    },
+    {
+      "id": "hsr-don-t-go-home-empty-handed",
+      "gameId": "hsr",
+      "title": "Don't Go Home Empty-Handed",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c8/Event_Don%27t_Go_Home_Empty-Handed.png/revision/latest/scale-to-width-down/450?cb=20261111055526"
+    },
+    {
+      "id": "hsr-stellar-companions-2026-11-11",
+      "gameId": "hsr",
+      "title": "Stellar Companions",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0c/Event_Stellar_Companions_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111055537"
+    },
+    {
+      "id": "hsr-claim-your-parcel",
+      "gameId": "hsr",
+      "title": "Claim Your Parcel",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6e/Event_Claim_Your_Parcel.png/revision/latest/scale-to-width-down/450?cb=20261111055520"
+    },
+    {
       "id": "hsr-affinitive-starveil",
       "gameId": "hsr",
       "title": "Affinitive Starveil",
@@ -781,71 +911,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/92/Event_Aha_Reckons_You_Need_This.png/revision/latest/scale-to-width-down/450?cb=20261111055513"
     },
     {
-      "id": "hsr-aptitude-showcase-2026-11-11",
-      "gameId": "hsr",
-      "title": "Aptitude Showcase",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T11:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Aptitude_Showcase_-_Aeon_%E2%98%85_Aha%2C_Silver_Wolf_LV.999%2C_Sparxie%2C_Yao_Guang%2C_Asta%2C_Lynx%2C_Yukong.png/revision/latest/scale-to-width-down/450?cb=20261116042821"
-    },
-    {
-      "id": "hsr-claim-your-parcel",
-      "gameId": "hsr",
-      "title": "Claim Your Parcel",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6e/Event_Claim_Your_Parcel.png/revision/latest/scale-to-width-down/450?cb=20261111055520"
-    },
-    {
-      "id": "hsr-cosmic-aesthetics-phantasia-showstage",
-      "gameId": "hsr",
-      "title": "Cosmic Aesthetics: Phantasia Showstage",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/450?cb=20261111024315"
-    },
-    {
-      "id": "hsr-don-t-go-home-empty-handed",
-      "gameId": "hsr",
-      "title": "Don't Go Home Empty-Handed",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c8/Event_Don%27t_Go_Home_Empty-Handed.png/revision/latest/scale-to-width-down/450?cb=20261111055526"
-    },
-    {
-      "id": "hsr-interastral-peace-gala-road-to-fame",
-      "gameId": "hsr",
-      "title": "Interastral Peace Gala: Road to Fame",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c7/Event_Interastral_Peace_Gala_Road_to_Fame.png/revision/latest/scale-to-width-down/450?cb=20261110211416"
-    },
-    {
       "id": "hsr-magic-invitation",
       "gameId": "hsr",
       "title": "Magic Invitation",
@@ -859,69 +924,17 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/450?cb=20261111055532"
     },
     {
-      "id": "hsr-myriad-symphony",
+      "id": "hsr-aptitude-showcase-2026-11-11",
       "gameId": "hsr",
-      "title": "Myriad Symphony",
+      "title": "Aptitude Showcase",
       "type": "EVENTO",
-      "subType": "In-Game Event",
+      "subType": "Character Trial",
       "startRaw": "2026-11-11T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endRaw": "2026-12-02T11:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/ca/Event_Myriad_Symphony.png/revision/latest/scale-to-width-down/450?cb=20261111050751"
-    },
-    {
-      "id": "hsr-nameless-honor-2026-11-11",
-      "gameId": "hsr",
-      "title": "Nameless Honor",
-      "type": "EVENTO",
-      "subType": "Battle Pass",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-21T03:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Event_Nameless_Honor.png/revision/latest/scale-to-width-down/450?cb=20240325033859"
-    },
-    {
-      "id": "hsr-relic-recon-2026-11-11",
-      "gameId": "hsr",
-      "title": "Relic Recon",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ec/Event_Relic_Recon.png/revision/latest/scale-to-width-down/450?cb=20251105025213"
-    },
-    {
-      "id": "hsr-stellar-companions-2026-11-11",
-      "gameId": "hsr",
-      "title": "Stellar Companions",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0c/Event_Stellar_Companions_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111055537"
-    },
-    {
-      "id": "hsr-the-fluffy-movie-overheated",
-      "gameId": "hsr",
-      "title": "The Fluffy Movie: Overheated",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Aptitude_Showcase_-_Aeon_%E2%98%85_Aha%2C_Silver_Wolf_LV.999%2C_Sparxie%2C_Yao_Guang%2C_Asta%2C_Lynx%2C_Yukong.png/revision/latest/scale-to-width-down/450?cb=20261116042821"
     },
     {
       "id": "hsr-a-comedy-of-stars-2026-11-11",
@@ -989,19 +1002,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
-      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-23",
-      "gameId": "hsr",
-      "title": "Divergent Universe: Cyclical Extrapolation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-23T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-11-30T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
       "id": "hsr-planar-fissure-2026-11-23",
       "gameId": "hsr",
       "title": "Planar Fissure",
@@ -1015,14 +1015,14 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest/scale-to-width-down/450?cb=20260726044453"
     },
     {
-      "id": "hsr-pure-fiction-2026-11-30",
+      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-23",
       "gameId": "hsr",
-      "title": "Pure Fiction: 4.7",
-      "type": "ENDGAME",
-      "subType": "Pure Fiction",
-      "startRaw": "2026-11-30T04:00:00",
+      "title": "Divergent Universe: Cyclical Extrapolation",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-23T04:00:00",
       "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-11T04:00:00",
+      "endRaw": "2026-11-30T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
@@ -1036,6 +1036,19 @@
       "startRaw": "2026-11-30T04:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-07T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
+      "id": "hsr-pure-fiction-2026-11-30",
+      "gameId": "hsr",
+      "title": "Pure Fiction: 4.7",
+      "type": "ENDGAME",
+      "subType": "Pure Fiction",
+      "startRaw": "2026-11-30T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-11T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"

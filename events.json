@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:52:41Z",
+  "updatedAt": "2026-12-06T23:45:03Z",
   "games": [
     {
       "id": "hsr",
@@ -1091,6 +1091,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/04/Indelible_Coterie_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175434"
+    },
+    {
+      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-12-07",
+      "gameId": "hsr",
+      "title": "Divergent Universe: Cyclical Extrapolation",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-07T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-14T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
       "id": "hsr-realm-of-the-strange-2026-12-11",

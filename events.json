@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:45:03Z",
+  "updatedAt": "2026-12-07T05:02:30Z",
   "games": [
     {
       "id": "hsr",
@@ -482,19 +482,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c4/Spiral_Abyss_Blessing_106.png/revision/latest/scale-to-width-down/450?cb=20260824225009"
     },
     {
-      "id": "gi-trial-of-the-usurper-event",
-      "gameId": "gi",
-      "title": "Trial of the Usurper (Event)",
-      "type": "EVENTO",
-      "subType": "Web Event",
-      "startRaw": "2026-11-16T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-11-26T23:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/7/75/Trial_of_the_Usurper.png/revision/latest/scale-to-width-down/450?cb=20261116140224"
-    },
-    {
       "id": "gi-stress-block-smashing-project",
       "gameId": "gi",
       "title": "Stress Block Smashing Project",
@@ -794,19 +781,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/ca/Event_Myriad_Symphony.png/revision/latest/scale-to-width-down/450?cb=20261111050751"
     },
     {
-      "id": "hsr-cosmic-aesthetics-phantasia-showstage",
-      "gameId": "hsr",
-      "title": "Cosmic Aesthetics: Phantasia Showstage",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/450?cb=20261111024315"
-    },
-    {
       "id": "hsr-interastral-peace-gala-road-to-fame",
       "gameId": "hsr",
       "title": "Interastral Peace Gala: Road to Fame",
@@ -818,6 +792,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c7/Event_Interastral_Peace_Gala_Road_to_Fame.png/revision/latest/scale-to-width-down/450?cb=20261110211416"
+    },
+    {
+      "id": "hsr-cosmic-aesthetics-phantasia-showstage",
+      "gameId": "hsr",
+      "title": "Cosmic Aesthetics: Phantasia Showstage",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/450?cb=20261111024315"
     },
     {
       "id": "hsr-the-fluffy-movie-overheated",
@@ -885,19 +872,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6e/Event_Claim_Your_Parcel.png/revision/latest/scale-to-width-down/450?cb=20261111055520"
     },
     {
-      "id": "hsr-affinitive-starveil",
-      "gameId": "hsr",
-      "title": "Affinitive Starveil",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/68/Event_Affinitive_Starveil.png/revision/latest/scale-to-width-down/450?cb=20261111054450"
-    },
-    {
       "id": "hsr-aha-reckons-you-need-this",
       "gameId": "hsr",
       "title": "Aha Reckons You Need This",
@@ -909,6 +883,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/92/Event_Aha_Reckons_You_Need_This.png/revision/latest/scale-to-width-down/450?cb=20261111055513"
+    },
+    {
+      "id": "hsr-affinitive-starveil",
+      "gameId": "hsr",
+      "title": "Affinitive Starveil",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/68/Event_Affinitive_Starveil.png/revision/latest/scale-to-width-down/450?cb=20261111054450"
     },
     {
       "id": "hsr-magic-invitation",
@@ -1002,19 +989,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
-      "id": "hsr-planar-fissure-2026-11-23",
-      "gameId": "hsr",
-      "title": "Planar Fissure",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-11-23T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-07T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest/scale-to-width-down/450?cb=20260726044453"
-    },
-    {
       "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-23",
       "gameId": "hsr",
       "title": "Divergent Universe: Cyclical Extrapolation",
@@ -1028,17 +1002,17 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
-      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-30",
+      "id": "hsr-planar-fissure-2026-11-23",
       "gameId": "hsr",
-      "title": "Divergent Universe: Cyclical Extrapolation",
+      "title": "Planar Fissure",
       "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-30T04:00:00",
+      "subType": "Double Drops",
+      "startRaw": "2026-11-23T04:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-07T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest/scale-to-width-down/450?cb=20260726044453"
     },
     {
       "id": "hsr-pure-fiction-2026-11-30",
@@ -1049,6 +1023,19 @@
       "startRaw": "2026-11-30T04:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2027-01-11T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
+      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-30",
+      "gameId": "hsr",
+      "title": "Divergent Universe: Cyclical Extrapolation",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-30T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-07T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
@@ -1249,19 +1236,6 @@
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
-      "id": "nte-nb-gold-clash-2026-11-23",
-      "gameId": "nte",
-      "title": "Gold Clash",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-23T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-07T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
       "id": "nte-nb-fishing-frenzy-2026-11-23",
       "gameId": "nte",
       "title": "Fishing Frenzy",
@@ -1275,37 +1249,24 @@
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
+      "id": "nte-nb-gold-clash-2026-11-23",
+      "gameId": "nte",
+      "title": "Gold Clash",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-07T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
       "id": "nte-nb-tycoon-s-deck-2026-12-02",
       "gameId": "nte",
       "title": "Tycoon's Deck",
       "type": "EVENTO",
       "subType": "In-Game Event",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-banner-exe-2026-12-02",
-      "gameId": "nte",
-      "title": "Exe (Limited Board)",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-banner-chaos-2026-12-02",
-      "gameId": "nte",
-      "title": "Chaos (Limited Board)",
-      "type": "BANNER",
-      "subType": "Limited Board",
       "startRaw": "2026-12-02T11:00:00+08:00",
       "startMode": "GLOBAL",
       "endRaw": "2026-12-23T05:59:00+08:00",

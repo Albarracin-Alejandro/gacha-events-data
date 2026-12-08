@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:54:50Z",
+  "updatedAt": "2026-12-08T17:25:38Z",
   "games": [
     {
       "id": "hsr",
@@ -235,6 +235,19 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/charhorheadicon/chr_0028_wulfa.png"
     },
     {
+      "id": "endfield-scarlet-claws-issue-2026-12-16",
+      "gameId": "endfield",
+      "title": "Scarlet Claws Issue (Lupine Scarlet)",
+      "type": "BANNER",
+      "subType": "RE-Factor Issue",
+      "startRaw": "2026-12-16T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-06T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/itemicon/wpn_sword_0022.png"
+    },
+    {
       "id": "endfield-season-of-wariness-2026-12-16",
       "gameId": "endfield",
       "title": "Season of Wariness",
@@ -259,19 +272,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_belt.png"
-    },
-    {
-      "id": "endfield-scarlet-claws-issue-2026-12-23",
-      "gameId": "endfield",
-      "title": "Scarlet Claws Issue (Lupine Scarlet)",
-      "type": "BANNER",
-      "subType": "RE-Factor Issue",
-      "startRaw": "2026-12-23T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-06T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/itemicon/wpn_sword_0022.png"
     },
     {
       "id": "endfield-sanity-supply-2026-12-31",

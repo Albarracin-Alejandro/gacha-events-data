@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:38:48Z",
+  "updatedAt": "2026-12-12T12:53:16Z",
   "games": [
     {
       "id": "hsr",
@@ -51,6 +51,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/itemicon/wpn_claym_0018.png"
+    },
+    {
+      "id": "endfield-3-000-oroberyl-gift-2026-11-18",
+      "gameId": "endfield",
+      "title": "3,000 Oroberyl gift",
+      "type": "EVENTO",
+      "subType": "Gift",
+      "startRaw": "2026-11-18T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-06T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
       "id": "endfield-to-every-wish-adrift-2026-11-24",
@@ -183,6 +196,19 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/battlepass/icon_bpshowcase_originium.webp"
     },
     {
+      "id": "endfield-version-1-7-update-compensation-1-800-oroberyl-2026-11-24",
+      "gameId": "endfield",
+      "title": "Version 1.7 update compensation: 1,800 Oroberyl",
+      "type": "EVENTO",
+      "subType": "Gift",
+      "startRaw": "2026-11-24T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-06T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
       "id": "endfield-monumental-revelation-tyranny-2026-12-02",
       "gameId": "endfield",
       "title": "Monumental Revelation: Tyranny",
@@ -207,6 +233,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "endfield-3-000-oroberyl-gift-1-000-a-day-for-3-days-2026-12-12",
+      "gameId": "endfield",
+      "title": "3,000 Oroberyl gift (1,000 a day for 3 days)",
+      "type": "EVENTO",
+      "subType": "Gift",
+      "startRaw": "2026-12-12T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-06T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
       "id": "endfield-rise-mega-arena-2026-12-16",
@@ -259,6 +298,32 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_seasontower.png"
+    },
+    {
+      "id": "endfield-lucky-carrot-s-games-of-wonder-2026-12-16",
+      "gameId": "endfield",
+      "title": "Lucky Carrot's Games of Wonder",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2026-12-16T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-06T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
+      "id": "endfield-workers-guards-roll-call-2026-12-16",
+      "gameId": "endfield",
+      "title": "Workers' Guards: Roll Call",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2026-12-16T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-06T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
       "id": "endfield-endmin-let-s-sort-the-prezzies-2026-12-23",
@@ -885,19 +950,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/450?cb=20261111055532"
     },
     {
-      "id": "hsr-aptitude-showcase-2026-11-11",
-      "gameId": "hsr",
-      "title": "Aptitude Showcase",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T11:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/33/Aptitude_Showcase_-_Aeon_%E2%98%85_Aha%2C_Silver_Wolf_LV.999%2C_Sparxie%2C_Yao_Guang%2C_Asta%2C_Lynx%2C_Yukong.png/revision/latest/scale-to-width-down/450?cb=20261116042821"
-    },
-    {
       "id": "hsr-a-comedy-of-stars-2026-11-11",
       "gameId": "hsr",
       "title": "A Comedy of Stars",
@@ -922,32 +974,6 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/46/Brilliant_Fixation_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210530"
-    },
-    {
-      "id": "hsr-coalesced-truths-2026-11-11",
-      "gameId": "hsr",
-      "title": "Coalesced Truths",
-      "type": "BANNER",
-      "subType": "Light Cone Event Warp",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T11:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/f5/Coalesced_Truths_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
-      "id": "hsr-indelible-coterie-2026-11-11",
-      "gameId": "hsr",
-      "title": "Indelible Coterie",
-      "type": "BANNER",
-      "subType": "Character Event Warp",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T11:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/da/Indelible_Coterie_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210634"
     },
     {
       "id": "hsr-apocalyptic-shadow-2026-11-16",
@@ -1247,71 +1273,6 @@
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
-    },
-    {
-      "id": "nte-nb-4-2026-11-11",
-      "gameId": "nte",
-      "title": "4",
-      "type": "BANNER",
-      "subType": "Arc Research Program",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-android-dreams-elyms-banner-2026-11-11",
-      "gameId": "nte",
-      "title": "Android Dreams: Elyms Banner",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-before-the-dawn-shinku-rerun-2026-11-11",
-      "gameId": "nte",
-      "title": "Before the Dawn: Shinku Rerun",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-shinku.jpg"
-    },
-    {
-      "id": "nte-nb-echo-special-arc-banner-2026-11-11",
-      "gameId": "nte",
-      "title": "Echo Special: Arc Banner",
-      "type": "BANNER",
-      "subType": "Arc Research Program",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-resolve-special-arc-banner-2026-11-11",
-      "gameId": "nte",
-      "title": "Resolve Special: Arc Banner",
-      "type": "BANNER",
-      "subType": "Arc Research Program",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-nb-9-2026-11-11",

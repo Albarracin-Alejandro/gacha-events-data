@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:53:16Z",
+  "updatedAt": "2026-12-13T07:12:18Z",
   "games": [
     {
       "id": "hsr",
@@ -1314,19 +1314,6 @@
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
-      "id": "nte-beyond-the-rails-2026-11-19",
-      "gameId": "nte",
-      "title": "Beyond the Rails: 14",
-      "type": "ENDGAME",
-      "subType": "Beyond the Rails",
-      "startRaw": "2026-11-19T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T04:00:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
-    },
-    {
       "id": "nte-nb-full-tank-ahead-2026-11-19",
       "gameId": "nte",
       "title": "Full Tank Ahead",
@@ -1335,32 +1322,6 @@
       "startRaw": "2026-11-19T11:00:00+08:00",
       "startMode": "GLOBAL",
       "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-1-2026-11-19",
-      "gameId": "nte",
-      "title": "1",
-      "type": "ENDGAME",
-      "subType": "Beyond the Rails",
-      "startRaw": "2026-11-19T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-03T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-beyond-the-rails-frozen-circle-2026-11-19",
-      "gameId": "nte",
-      "title": "Beyond the Rails: Frozen Circle",
-      "type": "ENDGAME",
-      "subType": "Beyond the Rails",
-      "startRaw": "2026-11-19T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-03T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
@@ -1663,32 +1624,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/0/02/Pioneer_Podcast_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261117005257"
-    },
-    {
-      "id": "wuwa-g8-lahai-roi-blocks-2026-11-19",
-      "gameId": "wuwa",
-      "title": "Lahai-Roi Blocks",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-19T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4442234/f5a43cc480bccb340eae836dec99eeff.png/show"
-    },
-    {
-      "id": "wuwa-g8-bountiful-crescendo-2026-11-26",
-      "gameId": "wuwa",
-      "title": "Bountiful Crescendo",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-11-26T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4275761/9da27892047354ac11aa10f31f884f89.png/show"
     },
     {
       "id": "wuwa-g8-lollo-campaign-2026-12-03",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:12:18Z",
+  "updatedAt": "2026-12-14T02:53:31Z",
   "games": [
     {
       "id": "hsr",
@@ -762,7 +762,7 @@
       "subType": "Memory of Chaos",
       "startRaw": "2026-09-28T06:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T03:59:00",
+      "endRaw": "2026-12-14T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
@@ -1093,6 +1093,32 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest/scale-to-width-down/450?cb=20260726044507"
     },
     {
+      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-12-14",
+      "gameId": "hsr",
+      "title": "Divergent Universe: Cyclical Extrapolation",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-14T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
+      "id": "hsr-memory-of-chaos-2026-12-14",
+      "gameId": "hsr",
+      "title": "Memory of Chaos: 4.7",
+      "type": "ENDGAME",
+      "subType": "Memory of Chaos",
+      "startRaw": "2026-12-14T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-25T04:00:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
       "id": "hsr-gift-of-odyssey-2026-12-23",
       "gameId": "hsr",
       "title": "Gift of Odyssey",
@@ -1247,6 +1273,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/ee/Hunter%27s_Crucible_Icon.png/revision/latest?cb=20261112032039"
+    },
+    {
+      "id": "nte-fandom-magic-lucky-flip",
+      "gameId": "nte",
+      "title": "Magic Lucky Flip",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
       "id": "nte-fandom-offline-equations",
@@ -1533,84 +1572,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
-      "id": "wuwa-absolute-pulsation-emerald-sentence-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Absolute Pulsation: Emerald Sentence",
-      "type": "BANNER",
-      "subType": "Featured Weapon Convene",
-      "startRaw": "2026-11-12T11:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T09:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Absolute_Pulsation_Emerald_Sentence_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060142"
-    },
-    {
-      "id": "wuwa-absolute-pulsation-lullaby-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Absolute Pulsation: Lullaby",
-      "type": "BANNER",
-      "subType": "Featured Weapon Convene",
-      "startRaw": "2026-11-12T11:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T09:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Absolute_Pulsation_Lullaby_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111054655"
-    },
-    {
-      "id": "wuwa-absolute-pulsation-solsworn-ciphers-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Absolute Pulsation: Solsworn Ciphers",
-      "type": "BANNER",
-      "subType": "Featured Weapon Convene",
-      "startRaw": "2026-11-12T11:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T09:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/6/67/Absolute_Pulsation_Solsworn_Ciphers_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060140"
-    },
-    {
-      "id": "wuwa-bloom-of-yesterday-s-dreamsoil-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Bloom of Yesterday's Dreamsoil",
-      "type": "BANNER",
-      "subType": "Featured Resonator Convene",
-      "startRaw": "2026-11-12T11:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T09:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/4/4e/Bloom_of_Yesterday%27s_Dreamsoil_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111054510"
-    },
-    {
-      "id": "wuwa-wanderer-knows-no-far-and-near-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Wanderer Knows No Far and Near",
-      "type": "BANNER",
-      "subType": "Featured Resonator Convene",
-      "startRaw": "2026-11-12T11:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T09:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/8/8d/Wanderer_Knows_No_Far_and_Near_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060205"
-    },
-    {
-      "id": "wuwa-when-the-runes-glitter-2026-11-12",
-      "gameId": "wuwa",
-      "title": "When the Runes Glitter",
-      "type": "BANNER",
-      "subType": "Featured Resonator Convene",
-      "startRaw": "2026-11-12T11:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-03T09:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/e/e1/When_the_Runes_Glitter_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261111060330"
     },
     {
       "id": "wuwa-pioneer-podcast-2026-11-12",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:50:36Z",
+  "updatedAt": "2026-12-15T17:40:00Z",
   "games": [
     {
       "id": "hsr",
@@ -398,8 +398,8 @@
       "subType": "In-Game Event",
       "startRaw": "2026-11-04T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-12-16T03:59:59",
-      "endMode": "SERVER_TIME",
+      "endRaw": "2026-12-16T03:59:59+08:00",
+      "endMode": "GLOBAL",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/34/The_Grand_Defense_Defy_the_Unjust_Judgment.png/revision/latest/scale-to-width-down/450?cb=20261102042153"
     },
@@ -895,7 +895,7 @@
       "endRaw": "2026-12-14T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-anomaly-arbitration-2026-11-11",
@@ -908,7 +908,7 @@
       "endRaw": "2026-12-23T06:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-come-with-me-take-the-journey-2026-11-11",
@@ -1080,32 +1080,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/450?cb=20261111055532"
     },
     {
-      "id": "hsr-a-comedy-of-stars-2026-11-11",
-      "gameId": "hsr",
-      "title": "A Comedy of Stars",
-      "type": "BANNER",
-      "subType": "Character Event Warp",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
-      "id": "hsr-brilliant-fixation-2026-11-11",
-      "gameId": "hsr",
-      "title": "Brilliant Fixation",
-      "type": "BANNER",
-      "subType": "Light Cone Event Warp",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/46/Brilliant_Fixation_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210530"
-    },
-    {
       "id": "hsr-apocalyptic-shadow-2026-11-16",
       "gameId": "hsr",
       "title": "Apocalyptic Shadow: 4.7",
@@ -1116,7 +1090,7 @@
       "endRaw": "2026-12-28T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-planar-fissure-2026-11-23",
@@ -1142,7 +1116,7 @@
       "endRaw": "2027-01-11T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-divergent-universe-cyclical-extrapolation-2026-11-30",
@@ -1155,7 +1129,7 @@
       "endRaw": "2026-12-07T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-aptitude-showcase-2026-12-02",
@@ -1171,32 +1145,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/59/Aptitude_Showcase_-_Aeon_%E2%98%85_Aha%2C_Acheron%2C_Dan_Heng_%E2%80%A2_Imbibitor_Lunae%2C_Jing_Yuan%2C_Asta%2C_Lynx%2C_Yukong.png/revision/latest/scale-to-width-down/450?cb=20261202185800"
     },
     {
-      "id": "hsr-coalesced-truths-2026-12-02",
-      "gameId": "hsr",
-      "title": "Coalesced Truths",
-      "type": "BANNER",
-      "subType": "Light Cone Event Warp",
-      "startRaw": "2026-12-02T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/23/Coalesced_Truths_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175439"
-    },
-    {
-      "id": "hsr-indelible-coterie-2026-12-02",
-      "gameId": "hsr",
-      "title": "Indelible Coterie",
-      "type": "BANNER",
-      "subType": "Character Event Warp",
-      "startRaw": "2026-12-02T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/04/Indelible_Coterie_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175434"
-    },
-    {
       "id": "hsr-divergent-universe-cyclical-extrapolation-2026-12-07",
       "gameId": "hsr",
       "title": "Divergent Universe: Cyclical Extrapolation",
@@ -1207,7 +1155,7 @@
       "endRaw": "2026-12-14T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-realm-of-the-strange-2026-12-11",
@@ -1233,7 +1181,7 @@
       "endRaw": "2026-12-21T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-memory-of-chaos-2026-12-14",
@@ -1246,7 +1194,7 @@
       "endRaw": "2027-01-25T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-gift-of-odyssey-2026-12-23",
@@ -1272,7 +1220,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-brilliant-fixation-2026-12-23-2",
@@ -1285,7 +1233,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-bygone-reminiscence-2026-12-23",
@@ -1298,7 +1246,7 @@
       "endRaw": "2027-01-13T11:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-let-sleeping-sharks-lie-2026-12-23",
@@ -1311,7 +1259,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-summer-chorus-2026-12-23",
@@ -1324,7 +1272,7 @@
       "endRaw": "2027-01-13T11:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-the-greatest-glow-2026-12-23",
@@ -1337,7 +1285,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-bygone-reminiscence-2027-01-13",
@@ -1350,7 +1298,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "hsr-over-the-gilded-tides-2027-01-13",
@@ -1363,7 +1311,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": null
     },
     {
       "id": "nte-fandom-android-dreams",
@@ -1652,71 +1600,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
-      "id": "wuwa-g8-ascendant-aces-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Ascendant Aces",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/rtvfiu0bt91jytu32p8q1gl4h87q"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-starpath-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gifts of Starpath",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
-      "id": "wuwa-g8-second-coming-of-solaris-unwritten-dreams-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Second Coming of Solaris: Unwritten Dreams",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/os83omotmcuz6x9t80xwcvqz7nyw"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-bygone-dreams-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gifts of Bygone Dreams",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/9gunks5cf0ct0bwcvkhqpne6zyij"
-    },
-    {
-      "id": "wuwa-g8-gift-of-starpath-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gift of Starpath",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
       "id": "wuwa-pioneer-podcast-2026-11-12",
       "gameId": "wuwa",
       "title": "Pioneer Podcast",
@@ -1728,71 +1611,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/0/02/Pioneer_Podcast_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261117005257"
-    },
-    {
-      "id": "wuwa-g8-lollo-campaign-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Lollo Campaign",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-17T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4298202/e12fac42565bd459156fe29106d56407.png/show"
-    },
-    {
-      "id": "wuwa-g8-dreamfield-odyssey-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Dreamfield Odyssey",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3ikaz9fu3j1p8elw1hbj2799y5xb"
-    },
-    {
-      "id": "wuwa-absolute-pulsation-azure-oath-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Absolute Pulsation: Azure Oath",
-      "type": "BANNER",
-      "subType": "Featured Weapon Convene",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/a/ad/Absolute_Pulsation_Azure_Oath_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025140"
-    },
-    {
-      "id": "wuwa-absolute-pulsation-firstlight-s-herald-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Absolute Pulsation: Firstlight's Herald",
-      "type": "BANNER",
-      "subType": "Featured Weapon Convene",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d9/Absolute_Pulsation_Firstlight%27s_Herald_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025139"
-    },
-    {
-      "id": "wuwa-absolute-pulsation-frostburn-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Absolute Pulsation: Frostburn",
-      "type": "BANNER",
-      "subType": "Featured Weapon Convene",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/5/5f/Absolute_Pulsation_Frostburn_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025142"
     },
     {
       "id": "wuwa-blessings-from-dewy-winds-2026-12-03",
@@ -1834,69 +1652,43 @@
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Voices_on_Azure_Feathers_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025137"
     },
     {
-      "id": "wuwa-g8-whither-the-wind-2026-12-07",
+      "id": "wuwa-absolute-pulsation-azure-oath-2026-12-03",
       "gameId": "wuwa",
-      "title": "Whither the Wind",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-07T10:00:00",
+      "title": "Absolute Pulsation: Azure Oath",
+      "type": "BANNER",
+      "subType": "Featured Weapon Convene",
+      "startRaw": "2026-12-03T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/j0e3ccuaxlxk8lhp25x3x7h5dkjz"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/a/ad/Absolute_Pulsation_Azure_Oath_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025140"
     },
     {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-07",
+      "id": "wuwa-absolute-pulsation-firstlight-s-herald-2026-12-03",
       "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-07T10:00:00",
+      "title": "Absolute Pulsation: Firstlight's Herald",
+      "type": "BANNER",
+      "subType": "Featured Weapon Convene",
+      "startRaw": "2026-12-03T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/j0e3ccuaxlxk8lhp25x3x7h5dkjz"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d9/Absolute_Pulsation_Firstlight%27s_Herald_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025139"
     },
     {
-      "id": "wuwa-g8-new-federation-encounters-2026-12-12",
+      "id": "wuwa-absolute-pulsation-frostburn-2026-12-03",
       "gameId": "wuwa",
-      "title": "New Federation Encounters",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-22T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/6uhdkgln84d4oa2wstslajnfircu"
-    },
-    {
-      "id": "wuwa-g8-chord-cleansing-2026-12-14",
-      "gameId": "wuwa",
-      "title": "Chord Cleansing",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-14T10:00:00",
+      "title": "Absolute Pulsation: Frostburn",
+      "type": "BANNER",
+      "subType": "Featured Weapon Convene",
+      "startRaw": "2026-12-03T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-21T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-14",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/5/5f/Absolute_Pulsation_Frostburn_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025142"
     },
     {
       "id": "zzz-threshold-simulation-hard-mode-myriad-endgame",
@@ -1951,32 +1743,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     },
     {
-      "id": "zzz-dragonfire-mirage-2026-12-02",
-      "gameId": "zzz",
-      "title": "Dragonfire Mirage",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2027-01-12T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/82/Dragonfire_Mirage_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261201054331"
-    },
-    {
-      "id": "zzz-iridescent-starsong-2026-12-02",
-      "gameId": "zzz",
-      "title": "Iridescent Starsong",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2027-01-12T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/3f/Iridescent_Starsong_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261201054350"
-    },
-    {
       "id": "zzz-lost-in-a-theatrical-dream",
       "gameId": "zzz",
       "title": "Lost in a Theatrical Dream",
@@ -2021,32 +1787,6 @@
       "title": "Final Act's Nocturne",
       "type": "BANNER",
       "subType": "Exclusive Channel",
-      "startRaw": "2027-01-01T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-21T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
-    },
-    {
-      "id": "zzz-practiced-perfection-2027-01-01",
-      "gameId": "zzz",
-      "title": "Practiced Perfection",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2027-01-01T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-12T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
-    },
-    {
-      "id": "zzz-requiem-araneae-2027-01-01",
-      "gameId": "zzz",
-      "title": "Requiem Araneae",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
       "startRaw": "2027-01-01T12:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2027-01-21T14:59:59",

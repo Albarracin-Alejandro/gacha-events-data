@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:16:29Z",
+  "updatedAt": "2026-12-16T20:33:46Z",
   "games": [
     {
       "id": "hsr",
@@ -66,35 +66,22 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
-      "id": "endfield-to-every-wish-adrift-2026-11-24",
+      "id": "endfield-chartered-headhunting-2026-11-24",
       "gameId": "endfield",
-      "title": "To Every Wish Adrift (Gilberta)",
+      "title": "Chartered Headhunting",
       "type": "BANNER",
-      "subType": "RE-Factor Headhunting",
+      "subType": "Chartered Headhunting",
       "startRaw": "2026-11-24T12:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-16T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/charhorheadicon/chr_0013_aglina.png"
-    },
-    {
-      "id": "endfield-floaty-traveler-issue-2026-11-24",
-      "gameId": "endfield",
-      "title": "Floaty Traveler Issue (Delivery Guaranteed)",
-      "type": "BANNER",
-      "subType": "RE-Factor Issue",
-      "startRaw": "2026-11-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-16T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/itemicon/wpn_funnel_0011.png"
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/charhorheadicon/chr_0040_sweetpie.png"
     },
     {
       "id": "endfield-season-of-scattering-2026-11-24",
       "gameId": "endfield",
-      "title": "Season of Scattering",
+      "title": "Season of Scattering (Echoes of War)",
       "type": "ENDGAME",
       "subType": "Echoes of War",
       "startRaw": "2026-11-24T12:00:00",
@@ -220,19 +207,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_highdifficulty_v1d7.png"
-    },
-    {
-      "id": "endfield-limited-time-event-2026-12-09",
-      "gameId": "endfield",
-      "title": "Limited-Time Event (Sanity Supply)",
-      "type": "EVENTO",
-      "subType": "Sanity Supply",
-      "startRaw": "2026-12-09T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-16T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_stamina.png"
     },
     {
       "id": "endfield-3-000-oroberyl-gift-1-000-a-day-for-3-days-2026-12-12",
@@ -378,6 +352,32 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/af/Where_Kristall_Roots_Run_Deep.png/revision/latest/scale-to-width-down/450?cb=20261102042006"
     },
     {
+      "id": "gi-miliastra-pass-2026-11-04",
+      "gameId": "gi",
+      "title": "Miliastra Pass",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-14T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/43/Chronicle_of_Polyphony.png/revision/latest/scale-to-width-down/450?cb=20261106032800"
+    },
+    {
+      "id": "gi-raiment-collection-2026-11-04",
+      "gameId": "gi",
+      "title": "Raiment Collection",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-16T05:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/9f/Raiment_Collection_Radiance_Ablaze.png/revision/latest/scale-to-width-down/450?cb=20261104060358"
+    },
+    {
       "id": "gi-the-grand-defense-defy-the-unjust-judgment-emergency-rescue",
       "gameId": "gi",
       "title": "The Grand Defense: Defy the Unjust Judgment: Emergency Rescue",
@@ -454,32 +454,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Hour_of_Ruin_Event.png/revision/latest/scale-to-width-down/450?cb=20261102042244"
-    },
-    {
-      "id": "gi-miliastra-pass-2026-11-04",
-      "gameId": "gi",
-      "title": "Miliastra Pass",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/43/Chronicle_of_Polyphony.png/revision/latest/scale-to-width-down/450?cb=20261106032800"
-    },
-    {
-      "id": "gi-raiment-collection-2026-11-04",
-      "gameId": "gi",
-      "title": "Raiment Collection",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-16T05:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/9f/Raiment_Collection_Radiance_Ablaze.png/revision/latest/scale-to-width-down/450?cb=20261104060358"
     },
     {
       "id": "gi-the-forge-realm-s-temper-2026-11-04",
@@ -635,7 +609,7 @@
       "endRaw": "2027-01-01T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/19/Epitome_Invocation_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040220"
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a8/Darkest_Night_Turns_to_Dawn_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040216"
     },
     {
       "id": "gi-long-night",
@@ -700,7 +674,7 @@
       "endRaw": "2027-01-15T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/19/Epitome_Invocation_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040220"
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a8/Darkest_Night_Turns_to_Dawn_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040216"
     },
     {
       "id": "gi-the-world-she-loves-event",
@@ -768,19 +742,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Wonderland_Treasures_Cloudglow_in_the_Drifting_Mist_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214051010"
     },
     {
-      "id": "gi-epitome-invocation-2026-12-16",
-      "gameId": "gi",
-      "title": "Epitome Invocation",
-      "type": "BANNER",
-      "subType": "Weapon Event Wish",
-      "startRaw": "2026-12-16T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2027-01-05T17:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/19/Epitome_Invocation_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040220"
-    },
-    {
       "id": "gi-darkest-night-turns-to-dawn-2026-12-16",
       "gameId": "gi",
       "title": "Darkest Night Turns to Dawn",
@@ -792,6 +753,19 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a8/Darkest_Night_Turns_to_Dawn_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040216"
+    },
+    {
+      "id": "gi-epitome-invocation-2026-12-16",
+      "gameId": "gi",
+      "title": "Epitome Invocation",
+      "type": "BANNER",
+      "subType": "Weapon Event Wish",
+      "startRaw": "2026-12-16T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-05T17:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/19/Epitome_Invocation_2026-12-16.png/revision/latest/scale-to-width-down/450?cb=20261214040220"
     },
     {
       "id": "gi-in-the-pale-star-s-service-2026-12-16",
@@ -1639,71 +1613,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
-      "id": "wuwa-g8-ascendant-aces-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Ascendant Aces",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/rtvfiu0bt91jytu32p8q1gl4h87q"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-starpath-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gifts of Starpath",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
-      "id": "wuwa-g8-second-coming-of-solaris-unwritten-dreams-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Second Coming of Solaris: Unwritten Dreams",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/os83omotmcuz6x9t80xwcvqz7nyw"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-bygone-dreams-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gifts of Bygone Dreams",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/9gunks5cf0ct0bwcvkhqpne6zyij"
-    },
-    {
-      "id": "wuwa-g8-gift-of-starpath-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gift of Starpath",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
       "id": "wuwa-pioneer-podcast-2026-11-12",
       "gameId": "wuwa",
       "title": "Pioneer Podcast",
@@ -1715,32 +1624,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/0/02/Pioneer_Podcast_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261117005257"
-    },
-    {
-      "id": "wuwa-g8-lollo-campaign-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Lollo Campaign",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-17T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4298202/e12fac42565bd459156fe29106d56407.png/show"
-    },
-    {
-      "id": "wuwa-g8-dreamfield-odyssey-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Dreamfield Odyssey",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3ikaz9fu3j1p8elw1hbj2799y5xb"
     },
     {
       "id": "wuwa-absolute-pulsation-azure-oath-2026-12-03",
@@ -1819,84 +1702,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Voices_on_Azure_Feathers_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025137"
-    },
-    {
-      "id": "wuwa-g8-whither-the-wind-2026-12-07",
-      "gameId": "wuwa",
-      "title": "Whither the Wind",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-07T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/j0e3ccuaxlxk8lhp25x3x7h5dkjz"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-07",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-07T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/j0e3ccuaxlxk8lhp25x3x7h5dkjz"
-    },
-    {
-      "id": "wuwa-g8-new-federation-encounters-2026-12-12",
-      "gameId": "wuwa",
-      "title": "New Federation Encounters",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-22T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/6uhdkgln84d4oa2wstslajnfircu"
-    },
-    {
-      "id": "wuwa-g8-chord-cleansing-2026-12-14",
-      "gameId": "wuwa",
-      "title": "Chord Cleansing",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-14",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-wilderness-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Gifts of Wilderness",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/73xl63xit0bx6c1sddzuiqqbdglj"
     },
     {
       "id": "zzz-threshold-simulation-hard-mode-myriad-endgame",

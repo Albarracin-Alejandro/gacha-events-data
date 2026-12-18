@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:38:02Z",
+  "updatedAt": "2026-12-18T03:04:26Z",
   "games": [
     {
       "id": "hsr",
@@ -352,6 +352,19 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/af/Where_Kristall_Roots_Run_Deep.png/revision/latest/scale-to-width-down/450?cb=20261102042006"
     },
     {
+      "id": "gi-battle-pass-sacred-spirit-chronicle",
+      "gameId": "gi",
+      "title": "Battle Pass: Sacred Spirit Chronicle",
+      "type": "EVENTO",
+      "subType": "Battle Pass",
+      "startRaw": "2026-11-04T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-14T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Battle_Pass_Sacred_Spirit_Chronicle.png/revision/latest/scale-to-width-down/450?cb=20261102162926"
+    },
+    {
       "id": "gi-miliastra-pass-2026-11-04",
       "gameId": "gi",
       "title": "Miliastra Pass",
@@ -415,19 +428,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/8/88/The_Grand_Defense_Defy_the_Unjust_Judgment_Tactical_Sweep_Stage_1_Location.png/revision/latest/scale-to-width-down/450?cb=20261111085356"
-    },
-    {
-      "id": "gi-battle-pass-sacred-spirit-chronicle",
-      "gameId": "gi",
-      "title": "Battle Pass: Sacred Spirit Chronicle",
-      "type": "EVENTO",
-      "subType": "Battle Pass",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Battle_Pass_Sacred_Spirit_Chronicle.png/revision/latest/scale-to-width-down/450?cb=20261102162926"
     },
     {
       "id": "gi-encounter-interlude-of-the-long-journey-event",

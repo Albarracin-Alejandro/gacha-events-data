@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:13:32Z",
+  "updatedAt": "2026-12-19T16:14:19Z",
   "games": [
     {
       "id": "hsr",
@@ -1535,6 +1535,71 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
+      "id": "wuwa-g8-ascendant-aces-2026-11-12",
+      "gameId": "wuwa",
+      "title": "Ascendant Aces",
+      "type": "EVENTO",
+      "subType": "Character Trial",
+      "startRaw": "2026-11-12T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/rtvfiu0bt91jytu32p8q1gl4h87q"
+    },
+    {
+      "id": "wuwa-g8-gifts-of-starpath-2026-11-12",
+      "gameId": "wuwa",
+      "title": "Gifts of Starpath",
+      "type": "EVENTO",
+      "subType": "Login Event",
+      "startRaw": "2026-11-12T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
+    },
+    {
+      "id": "wuwa-g8-second-coming-of-solaris-unwritten-dreams-2026-11-12",
+      "gameId": "wuwa",
+      "title": "Second Coming of Solaris: Unwritten Dreams",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-12T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/os83omotmcuz6x9t80xwcvqz7nyw"
+    },
+    {
+      "id": "wuwa-g8-gifts-of-bygone-dreams-2026-11-12",
+      "gameId": "wuwa",
+      "title": "Gifts of Bygone Dreams",
+      "type": "EVENTO",
+      "subType": "Login Event",
+      "startRaw": "2026-11-12T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/9gunks5cf0ct0bwcvkhqpne6zyij"
+    },
+    {
+      "id": "wuwa-g8-gift-of-starpath-2026-11-12",
+      "gameId": "wuwa",
+      "title": "Gift of Starpath",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-12T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
+    },
+    {
       "id": "wuwa-pioneer-podcast-2026-11-12",
       "gameId": "wuwa",
       "title": "Pioneer Podcast",
@@ -1546,6 +1611,32 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/0/02/Pioneer_Podcast_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261117005257"
+    },
+    {
+      "id": "wuwa-g8-lollo-campaign-2026-12-03",
+      "gameId": "wuwa",
+      "title": "Lollo Campaign",
+      "type": "EVENTO",
+      "subType": "Double Drops",
+      "startRaw": "2026-12-03T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-17T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/4298202/e12fac42565bd459156fe29106d56407.png/show"
+    },
+    {
+      "id": "wuwa-g8-dreamfield-odyssey-2026-12-03",
+      "gameId": "wuwa",
+      "title": "Dreamfield Odyssey",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-03T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/3ikaz9fu3j1p8elw1hbj2799y5xb"
     },
     {
       "id": "wuwa-absolute-pulsation-azure-oath-2026-12-03",
@@ -1624,6 +1715,84 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Voices_on_Azure_Feathers_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025137"
+    },
+    {
+      "id": "wuwa-g8-whither-the-wind-2026-12-07",
+      "gameId": "wuwa",
+      "title": "Whither the Wind",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-07T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/j0e3ccuaxlxk8lhp25x3x7h5dkjz"
+    },
+    {
+      "id": "wuwa-g8-new-federation-encounters-2026-12-12",
+      "gameId": "wuwa",
+      "title": "New Federation Encounters",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-12T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-22T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/6uhdkgln84d4oa2wstslajnfircu"
+    },
+    {
+      "id": "wuwa-g8-chord-cleansing-2026-12-14",
+      "gameId": "wuwa",
+      "title": "Chord Cleansing",
+      "type": "EVENTO",
+      "subType": "Double Drops",
+      "startRaw": "2026-12-14T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
+    },
+    {
+      "id": "wuwa-g8-tower-of-adversity-2026-12-14",
+      "gameId": "wuwa",
+      "title": "Tower of Adversity",
+      "type": "ENDGAME",
+      "subType": "Tower of Adversity",
+      "startRaw": "2026-12-14T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-21T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
+    },
+    {
+      "id": "wuwa-g8-gifts-of-wilderness-2026-12-22",
+      "gameId": "wuwa",
+      "title": "Gifts of Wilderness",
+      "type": "EVENTO",
+      "subType": "Login Event",
+      "startRaw": "2026-12-22T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-02-01T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/73xl63xit0bx6c1sddzuiqqbdglj"
+    },
+    {
+      "id": "wuwa-g8-tower-of-adversity-2026-12-22",
+      "gameId": "wuwa",
+      "title": "Tower of Adversity",
+      "type": "ENDGAME",
+      "subType": "Tower of Adversity",
+      "startRaw": "2026-12-22T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-02-01T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/73xl63xit0bx6c1sddzuiqqbdglj"
     },
     {
       "id": "zzz-threshold-simulation-hard-mode-myriad-endgame",

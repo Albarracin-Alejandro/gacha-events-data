@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:09:18Z",
+  "updatedAt": "2026-12-22T22:38:00Z",
   "games": [
     {
       "id": "hsr",
@@ -859,6 +859,45 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6c/Event_Come_With_Me%2C_Take_the_Journey_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111045412"
     },
     {
+      "id": "hsr-affinitive-starveil",
+      "gameId": "hsr",
+      "title": "Affinitive Starveil",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/68/Event_Affinitive_Starveil.png/revision/latest/scale-to-width-down/450?cb=20261111054450"
+    },
+    {
+      "id": "hsr-aha-reckons-you-need-this",
+      "gameId": "hsr",
+      "title": "Aha Reckons You Need This",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/92/Event_Aha_Reckons_You_Need_This.png/revision/latest/scale-to-width-down/450?cb=20261111055513"
+    },
+    {
+      "id": "hsr-claim-your-parcel",
+      "gameId": "hsr",
+      "title": "Claim Your Parcel",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6e/Event_Claim_Your_Parcel.png/revision/latest/scale-to-width-down/450?cb=20261111055520"
+    },
+    {
       "id": "hsr-cosmic-aesthetics-phantasia-showstage",
       "gameId": "hsr",
       "title": "Cosmic Aesthetics: Phantasia Showstage",
@@ -870,6 +909,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/450?cb=20261111024315"
+    },
+    {
+      "id": "hsr-don-t-go-home-empty-handed",
+      "gameId": "hsr",
+      "title": "Don't Go Home Empty-Handed",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c8/Event_Don%27t_Go_Home_Empty-Handed.png/revision/latest/scale-to-width-down/450?cb=20261111055526"
     },
     {
       "id": "hsr-interastral-peace-gala-road-to-fame",
@@ -885,17 +937,17 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c7/Event_Interastral_Peace_Gala_Road_to_Fame.png/revision/latest/scale-to-width-down/450?cb=20261110211416"
     },
     {
-      "id": "hsr-the-fluffy-movie-overheated",
+      "id": "hsr-magic-invitation",
       "gameId": "hsr",
-      "title": "The Fluffy Movie: Overheated",
+      "title": "Magic Invitation",
       "type": "EVENTO",
       "subType": "In-Game Event",
       "startRaw": "2026-11-11T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/450?cb=20261111055532"
     },
     {
       "id": "hsr-myriad-symphony",
@@ -909,6 +961,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/ca/Event_Myriad_Symphony.png/revision/latest/scale-to-width-down/450?cb=20261111050751"
+    },
+    {
+      "id": "hsr-nameless-honor-2026-11-11",
+      "gameId": "hsr",
+      "title": "Nameless Honor",
+      "type": "EVENTO",
+      "subType": "Battle Pass",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-21T03:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Event_Nameless_Honor.png/revision/latest/scale-to-width-down/450?cb=20240325033859"
     },
     {
       "id": "hsr-relic-recon-2026-11-11",
@@ -937,82 +1002,17 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0c/Event_Stellar_Companions_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111055537"
     },
     {
-      "id": "hsr-don-t-go-home-empty-handed",
+      "id": "hsr-the-fluffy-movie-overheated",
       "gameId": "hsr",
-      "title": "Don't Go Home Empty-Handed",
+      "title": "The Fluffy Movie: Overheated",
       "type": "EVENTO",
       "subType": "In-Game Event",
       "startRaw": "2026-11-11T11:00:00+08:00",
       "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
+      "endRaw": "2026-12-23T03:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c8/Event_Don%27t_Go_Home_Empty-Handed.png/revision/latest/scale-to-width-down/450?cb=20261111055526"
-    },
-    {
-      "id": "hsr-claim-your-parcel",
-      "gameId": "hsr",
-      "title": "Claim Your Parcel",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6e/Event_Claim_Your_Parcel.png/revision/latest/scale-to-width-down/450?cb=20261111055520"
-    },
-    {
-      "id": "hsr-affinitive-starveil",
-      "gameId": "hsr",
-      "title": "Affinitive Starveil",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/68/Event_Affinitive_Starveil.png/revision/latest/scale-to-width-down/450?cb=20261111054450"
-    },
-    {
-      "id": "hsr-aha-reckons-you-need-this",
-      "gameId": "hsr",
-      "title": "Aha Reckons You Need This",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/92/Event_Aha_Reckons_You_Need_This.png/revision/latest/scale-to-width-down/450?cb=20261111055513"
-    },
-    {
-      "id": "hsr-magic-invitation",
-      "gameId": "hsr",
-      "title": "Magic Invitation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/450?cb=20261111055532"
-    },
-    {
-      "id": "hsr-nameless-honor-2026-11-11",
-      "gameId": "hsr",
-      "title": "Nameless Honor",
-      "type": "EVENTO",
-      "subType": "Battle Pass",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-21T03:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Event_Nameless_Honor.png/revision/latest/scale-to-width-down/450?cb=20240325033859"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
     },
     {
       "id": "hsr-a-comedy-of-stars-2026-11-11",
@@ -1153,6 +1153,19 @@
       "startRaw": "2026-12-14T04:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2026-12-21T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+    },
+    {
+      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-12-21",
+      "gameId": "hsr",
+      "title": "Divergent Universe: Cyclical Extrapolation",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-21T04:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-28T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
@@ -1363,7 +1376,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/5/53/Magic_Lucky_Flip.png/revision/latest/scale-to-width-down/450?cb=20261222205316"
     },
     {
       "id": "nte-fandom-offline-equations",
@@ -1389,7 +1402,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/5/53/Dreamgate_Special_20261223.jpg/revision/latest/scale-to-width-down/450?cb=20261222182026"
     },
     {
       "id": "nte-nb-9-2026-11-11",
@@ -1532,7 +1545,7 @@
       "endRaw": "2026-12-17T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/5/53/Dreamgate_Special_20261223.jpg/revision/latest/scale-to-width-down/450?cb=20261222182026"
     },
     {
       "id": "nte-nb-fons-rush-2026-12-07",
@@ -1571,7 +1584,46 @@
       "endRaw": "2026-12-31T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/5/53/Dreamgate_Special_20261223.jpg/revision/latest/scale-to-width-down/450?cb=20261222182026"
+    },
+    {
+      "id": "nte-dreamgate-special-2026-12-23",
+      "gameId": "nte",
+      "title": "Dreamgate Special",
+      "type": "BANNER",
+      "subType": "Arc Research Program",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-13T05:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/5/53/Dreamgate_Special_20261223.jpg/revision/latest/scale-to-width-down/450?cb=20261222182026"
+    },
+    {
+      "id": "nte-endgame-special-2026-12-23",
+      "gameId": "nte",
+      "title": "Endgame Special",
+      "type": "BANNER",
+      "subType": "Arc Research Program",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-13T05:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/6/64/Endgame_Special.png/revision/latest/scale-to-width-down/450?cb=20261222173635"
+    },
+    {
+      "id": "nte-theory-of-fluidity-2026-12-23",
+      "gameId": "nte",
+      "title": "Theory of Fluidity",
+      "type": "BANNER",
+      "subType": "Limited Board",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-13T05:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/d/d5/Theory_of_Fluidity.png/revision/latest/scale-to-width-down/450?cb=20261222172654"
     },
     {
       "id": "wuwa-pioneer-podcast-2026-11-12",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:52:20Z",
+  "updatedAt": "2026-12-23T22:33:17Z",
   "games": [
     {
       "id": "hsr",
@@ -40,19 +40,6 @@
   ],
   "events": [
     {
-      "id": "endfield-seal-of-jade-issue-2026-10-14",
-      "gameId": "endfield",
-      "title": "Seal of Jade Issue (Jade Vessel)",
-      "type": "BANNER",
-      "subType": "Arsenal Issue",
-      "startRaw": "2026-10-14T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/itemicon/wpn_claym_0018.png"
-    },
-    {
       "id": "endfield-3-000-oroberyl-gift-2026-11-18",
       "gameId": "endfield",
       "title": "3,000 Oroberyl gift",
@@ -73,7 +60,7 @@
       "subType": "Chartered Headhunting",
       "startRaw": "2026-11-24T12:00:00",
       "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-16T03:59:00",
+      "endRaw": "2026-12-23T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/charhorheadicon/chr_0040_sweetpie.png"
@@ -90,58 +77,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_seasontower.png"
-    },
-    {
-      "id": "endfield-combat-drills-2026-11-24",
-      "gameId": "endfield",
-      "title": "Combat Drills",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_character_trial_sweetpie.png"
-    },
-    {
-      "id": "endfield-roaming-wilderpaw-sign-in-2026-11-24",
-      "gameId": "endfield",
-      "title": "Roaming Wilderpaw Sign-In",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/bg_activity_tab_char_sign_sweetpie.png"
-    },
-    {
-      "id": "endfield-caps-shrooms-fungi-2026-11-24",
-      "gameId": "endfield",
-      "title": "Caps! Shrooms! FUNGI!",
-      "type": "EVENTO",
-      "subType": "Guide Event",
-      "startRaw": "2026-11-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_guide_dam.png"
-    },
-    {
-      "id": "endfield-anvil-backpack-plus-a-pot-o-honey-2026-11-24",
-      "gameId": "endfield",
-      "title": "Anvil, Backpack, Plus A Pot o'Honey (Kay)",
-      "type": "BANNER",
-      "subType": "Chartered Headhunting",
-      "startRaw": "2026-11-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/charhorheadicon/chr_0040_sweetpie.png"
     },
     {
       "id": "endfield-array-building-mend-the-old-gash-2026-11-24",
@@ -1184,6 +1119,19 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
+      "id": "hsr-aptitude-showcase-2026-12-23",
+      "gameId": "hsr",
+      "title": "Aptitude Showcase",
+      "type": "EVENTO",
+      "subType": "Character Trial",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-13T11:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/11/Aptitude_Showcase_-_Ellen%2C_Astra_Yao%2C_Robin_%E2%80%A2_Summeretto%2C_Natasha%2C_Pela%2C_Hanya.png/revision/latest/scale-to-width-down/450?cb=20261223151523"
+    },
+    {
       "id": "hsr-gift-of-odyssey-2026-12-23",
       "gameId": "hsr",
       "title": "Gift of Odyssey",
@@ -1208,6 +1156,32 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Event_Nameless_Honor.png/revision/latest/scale-to-width-down/450?cb=20240325033859"
+    },
+    {
+      "id": "hsr-fashion-guide-of-the-cosmos-carefree-wandering",
+      "gameId": "hsr",
+      "title": "Fashion Guide of the Cosmos: Carefree Wandering",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-02-01T03:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/19/Event_Fashion_Guide_of_the_Cosmos_Carefree_Wandering.png/revision/latest/scale-to-width-down/450?cb=20261223031348"
+    },
+    {
+      "id": "hsr-intersecting-melodies",
+      "gameId": "hsr",
+      "title": "Intersecting Melodies",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-03-17T06:00:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3e/Event_Intersecting_Melodies.png/revision/latest/scale-to-width-down/450?cb=20261223031357"
     },
     {
       "id": "hsr-bygone-reminiscence-2026-12-23",
@@ -1262,19 +1236,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
     },
     {
-      "id": "hsr-aptitude-showcase-2026-12-23",
-      "gameId": "hsr",
-      "title": "Aptitude Showcase",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-12-23T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2027-01-13T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
       "id": "hsr-planar-fissure-2027-01-04",
       "gameId": "hsr",
       "title": "Planar Fissure",
@@ -1293,7 +1254,7 @@
       "title": "Bygone Reminiscence",
       "type": "BANNER",
       "subType": "Light Cone Event Warp",
-      "startRaw": "2027-01-12T12:00:00+08:00",
+      "startRaw": "2027-01-13T12:00:00+08:00",
       "startMode": "GLOBAL",
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
@@ -1306,7 +1267,7 @@
       "title": "Over the Gilded Tides",
       "type": "BANNER",
       "subType": "Character Event Warp",
-      "startRaw": "2027-01-12T12:00:00+08:00",
+      "startRaw": "2027-01-13T12:00:00+08:00",
       "startMode": "GLOBAL",
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
@@ -1600,19 +1561,6 @@
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
-      "id": "nte-nb-7-2026-12-23",
-      "gameId": "nte",
-      "title": "7",
-      "type": "EVENTO",
-      "subType": "Battle Pass",
-      "startRaw": "2026-12-23T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2027-02-02T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/ui/vehicles/offline.webp"
-    },
-    {
       "id": "nte-nb-circle-bounty-2026-12-23",
       "gameId": "nte",
       "title": "Circle Bounty",
@@ -1717,6 +1665,32 @@
       "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
+      "id": "nte-nb-1-2026-12-31",
+      "gameId": "nte",
+      "title": "1",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-12-31T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-14T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/events/beyond_the_rails.webp"
+    },
+    {
+      "id": "nte-nb-beyond-the-rails-muted-circle-2026-12-31",
+      "gameId": "nte",
+      "title": "Beyond the Rails: Muted Circle",
+      "type": "ENDGAME",
+      "subType": "Beyond the Rails",
+      "startRaw": "2026-12-31T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-14T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
       "id": "nte-nb-the-paradox-of-puppetry-ellie-banner-2027-01-13",
       "gameId": "nte",
       "title": "The Paradox of Puppetry: Ellie Banner",
@@ -1743,6 +1717,19 @@
       "imageUrl": "https://www.ntebuild.com/images/cards/nte-drip-zankou-card.webp"
     },
     {
+      "id": "nte-nb-dvo-k-super-cup-2027-01-13",
+      "gameId": "nte",
+      "title": "Dvořák Super Cup",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2027-01-13T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-02-03T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
       "id": "nte-beyond-the-rails-2027-01-14",
       "gameId": "nte",
       "title": "Beyond the Rails: 18",
@@ -1754,6 +1741,32 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+    },
+    {
+      "id": "nte-nb-pixel-surge-2027-01-18",
+      "gameId": "nte",
+      "title": "Pixel Surge",
+      "type": "EVENTO",
+      "subType": "Double Drops",
+      "startRaw": "2027-01-18T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-01-25T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
+    },
+    {
+      "id": "nte-nb-teatime-treasure-hunt-2027-01-21",
+      "gameId": "nte",
+      "title": "Teatime Treasure Hunt",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2027-01-21T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-02-03T05:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#EC407A",
+      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-beyond-the-rails-2027-01-28",

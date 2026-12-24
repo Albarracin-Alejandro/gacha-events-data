@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:00:54Z",
+  "updatedAt": "2026-12-24T12:56:33Z",
   "games": [
     {
       "id": "hsr",
@@ -703,19 +703,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/21/Overflowing_Favor_2026-10-26.png/revision/latest/scale-to-width-down/450?cb=20261024120142"
     },
     {
-      "id": "hsr-memory-of-chaos-2026-09-28",
-      "gameId": "hsr",
-      "title": "Memory of Chaos: 4.6",
-      "type": "ENDGAME",
-      "subType": "Memory of Chaos",
-      "startRaw": "2026-09-28T06:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T04:00:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
       "id": "hsr-anomaly-arbitration-2026-11-11",
       "gameId": "hsr",
       "title": "Anomaly Arbitration: 4.7",
@@ -989,19 +976,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/04/Indelible_Coterie_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175434"
     },
     {
-      "id": "hsr-divergent-universe-cyclical-extrapolation-2026-12-07",
-      "gameId": "hsr",
-      "title": "Divergent Universe: Cyclical Extrapolation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-07T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-14T03:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
       "id": "hsr-realm-of-the-strange-2026-12-11",
       "gameId": "hsr",
       "title": "Realm of the Strange",
@@ -1142,7 +1116,7 @@
       "endRaw": "2027-01-13T11:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-let-sleeping-sharks-lie-2026-12-23",
@@ -1155,7 +1129,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/46/Let_Sleeping_Sharks_Lie_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224070056"
     },
     {
       "id": "hsr-summer-chorus-2026-12-23",
@@ -1168,7 +1142,7 @@
       "endRaw": "2027-01-13T11:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/aa/Summer_Chorus_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065301"
     },
     {
       "id": "hsr-the-greatest-glow-2026-12-23",
@@ -1181,7 +1155,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c3/The_Greatest_Glow_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224070312"
     },
     {
       "id": "hsr-planar-fissure-2027-01-04",
@@ -1390,19 +1364,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
-    },
-    {
-      "id": "nte-nb-fons-rush-2026-12-07",
-      "gameId": "nte",
-      "title": "Fons Rush",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-07T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-14T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
     },
     {
       "id": "nte-nb-magic-lucky-flip-2026-12-10",
@@ -1730,58 +1691,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
     },
     {
-      "id": "wuwa-g8-ascendant-aces-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Ascendant Aces",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/rtvfiu0bt91jytu32p8q1gl4h87q"
-    },
-    {
-      "id": "wuwa-g8-second-coming-of-solaris-unwritten-dreams-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Second Coming of Solaris: Unwritten Dreams",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/os83omotmcuz6x9t80xwcvqz7nyw"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-bygone-dreams-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gifts of Bygone Dreams",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/9gunks5cf0ct0bwcvkhqpne6zyij"
-    },
-    {
-      "id": "wuwa-g8-gift-of-starpath-2026-11-12",
-      "gameId": "wuwa",
-      "title": "Gift of Starpath",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4545675/f4ea01765af6d92ed9d9fbc624686c31.png/show"
-    },
-    {
       "id": "wuwa-pioneer-podcast-2026-11-12",
       "gameId": "wuwa",
       "title": "Pioneer Podcast",
@@ -1793,32 +1702,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/0/02/Pioneer_Podcast_2026-11-12.jpg/revision/latest/scale-to-width-down/450?cb=20261117005257"
-    },
-    {
-      "id": "wuwa-g8-lollo-campaign-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Lollo Campaign",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-17T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4298202/e12fac42565bd459156fe29106d56407.png/show"
-    },
-    {
-      "id": "wuwa-g8-dreamfield-odyssey-2026-12-03",
-      "gameId": "wuwa",
-      "title": "Dreamfield Odyssey",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-03T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3ikaz9fu3j1p8elw1hbj2799y5xb"
     },
     {
       "id": "wuwa-absolute-pulsation-azure-oath-2026-12-03",
@@ -1897,201 +1780,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#26A69A",
       "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Voices_on_Azure_Feathers_2026-12-03.jpg/revision/latest/scale-to-width-down/450?cb=20261203025137"
-    },
-    {
-      "id": "wuwa-g8-whither-the-wind-2026-12-07",
-      "gameId": "wuwa",
-      "title": "Whither the Wind",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-07T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/j0e3ccuaxlxk8lhp25x3x7h5dkjz"
-    },
-    {
-      "id": "wuwa-g8-new-federation-encounters-2026-12-12",
-      "gameId": "wuwa",
-      "title": "New Federation Encounters",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-22T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/6uhdkgln84d4oa2wstslajnfircu"
-    },
-    {
-      "id": "wuwa-g8-chord-cleansing-2026-12-14",
-      "gameId": "wuwa",
-      "title": "Chord Cleansing",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-14",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-21T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
-    },
-    {
-      "id": "wuwa-g8-back-to-solaris-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Back to Solaris",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4628926/673af93200c280efe265c03b47bb26b1.png/show"
-    },
-    {
-      "id": "wuwa-g8-gifts-of-wilderness-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Gifts of Wilderness",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/73xl63xit0bx6c1sddzuiqqbdglj"
-    },
-    {
-      "id": "wuwa-g8-new-federation-an-invitation-2026-12-22",
-      "gameId": "wuwa",
-      "title": "New Federation: An Invitation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/vjuqr64mrljg18j69d6059sqe94t"
-    },
-    {
-      "id": "wuwa-g8-sweetdream-tuning-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Sweetdream Tuning",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4521401/cf972fa9fe34e2567f0de4e45a39af13.png/show"
-    },
-    {
-      "id": "wuwa-g8-behold-new-federation-s-tomorrow-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Behold, New Federation's Tomorrow!",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/z3onrtwwiloxyw8gt358vqicc0so"
-    },
-    {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/73xl63xit0bx6c1sddzuiqqbdglj"
-    },
-    {
-      "id": "wuwa-g8-traces-of-the-past-2026-12-31",
-      "gameId": "wuwa",
-      "title": "Traces of the Past",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-31T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-14T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/089yyfk1fjdzdq8a5xpwf3d1xk38"
-    },
-    {
-      "id": "wuwa-g8-bountiful-crescendo-2027-01-07",
-      "gameId": "wuwa",
-      "title": "Bountiful Crescendo",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2027-01-07T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-14T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4275761/9da27892047354ac11aa10f31f884f89.png/show"
-    },
-    {
-      "id": "wuwa-g8-sync-simulation-2027-01-14",
-      "gameId": "wuwa",
-      "title": "Sync Simulation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2027-01-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/010b1ohlt58xbfkhwaa1nowkzvid"
-    },
-    {
-      "id": "wuwa-g8-dream-in-the-shell-2027-01-14",
-      "gameId": "wuwa",
-      "title": "Dream in the Shell",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2027-01-14T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/wgx2wyfkl07jlljljylp4d4w39t4"
-    },
-    {
-      "id": "wuwa-g8-beyond-the-waves-2027-01-21",
-      "gameId": "wuwa",
-      "title": "Beyond the Waves",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2027-01-21T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/4629160/7165f41a8c92ad69083fce902214ace0.png/show"
     },
     {
       "id": "zzz-threshold-simulation-hard-mode-myriad-endgame",

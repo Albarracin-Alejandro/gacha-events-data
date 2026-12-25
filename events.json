@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:48:32Z",
+  "updatedAt": "2026-12-25T22:18:03Z",
   "games": [
     {
       "id": "hsr",
@@ -157,6 +157,19 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
+      "id": "endfield-rossi-s-giveaway-on-discord-500-oroberyl-2026-12-15",
+      "gameId": "endfield",
+      "title": "Rossi's giveaway on Discord: 500 Oroberyl",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2026-12-15T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-03T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
       "id": "endfield-lucky-carrot-s-games-of-wonder-2026-12-16",
       "gameId": "endfield",
       "title": "Lucky Carrot's Games of Wonder",
@@ -235,6 +248,19 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_seasontower.png"
     },
     {
+      "id": "endfield-uni-president-pudding-collaboration-in-taiwan-2026-12-22",
+      "gameId": "endfield",
+      "title": "Uni-President Pudding collaboration in Taiwan",
+      "type": "EVENTO",
+      "subType": "Collaboration",
+      "startRaw": "2026-12-22T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-19T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
       "id": "endfield-endmin-let-s-sort-the-prezzies-2026-12-23",
       "gameId": "endfield",
       "title": "Endmin! Let's Sort the Prezzies!",
@@ -248,6 +274,45 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_belt.png"
     },
     {
+      "id": "endfield-anniversary-giveaway-on-x-50-gift-cards-2026-12-24",
+      "gameId": "endfield",
+      "title": "Anniversary giveaway on X: 50 gift cards",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2026-12-24T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-31T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
+      "id": "endfield-holiday-giveaway-on-x-250-prizes-2026-12-25",
+      "gameId": "endfield",
+      "title": "Holiday giveaway on X: 250 prizes",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2026-12-25T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-31T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
+      "id": "endfield-round1-collaboration-part-2-japan-2026-12-25",
+      "gameId": "endfield",
+      "title": "ROUND1 collaboration, part 2 (Japan)",
+      "type": "EVENTO",
+      "subType": "Collaboration",
+      "startRaw": "2026-12-25T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-02-10T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
       "id": "endfield-sanity-supply-2026-12-31",
       "gameId": "endfield",
       "title": "Sanity Supply",
@@ -259,6 +324,32 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "endfield-1st-anniversary-festival-korea-2027-01-08",
+      "gameId": "endfield",
+      "title": "1st Anniversary Festival (Korea)",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2027-01-08T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-10T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
+      "id": "endfield-1st-anniversary-festival-japan-2027-01-09",
+      "gameId": "endfield",
+      "title": "1st Anniversary Festival (Japan)",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2027-01-09T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-11T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
       "id": "gi-to-temper-thyself-and-journey-far-2026-11-02",
@@ -326,32 +417,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/8/88/The_Grand_Defense_Defy_the_Unjust_Judgment_Tactical_Sweep_Stage_1_Location.png/revision/latest/scale-to-width-down/450?cb=20261111085356"
     },
     {
-      "id": "gi-encounter-interlude-of-the-long-journey-event",
-      "gameId": "gi",
-      "title": "Encounter: Interlude of the Long Journey (Event)",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/de/Encounter_Interlude_of_the_Long_Journey.png/revision/latest/scale-to-width-down/450?cb=20261102042059"
-    },
-    {
-      "id": "gi-hour-of-ruin-event",
-      "gameId": "gi",
-      "title": "Hour of Ruin (Event)",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-04T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Hour_of_Ruin_Event.png/revision/latest/scale-to-width-down/450?cb=20261102042244"
-    },
-    {
       "id": "gi-raiment-collection-2026-11-04",
       "gameId": "gi",
       "title": "Raiment Collection",
@@ -363,71 +428,6 @@
       "endMode": "GLOBAL",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/9f/Raiment_Collection_Radiance_Ablaze.png/revision/latest/scale-to-width-down/450?cb=20261104060358"
-    },
-    {
-      "id": "gi-test-run-character-trial-event-2026-11-24",
-      "gameId": "gi",
-      "title": "Test Run - Character Trial Event",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-11-24T18:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/b/b4/Test_Run_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261125133021"
-    },
-    {
-      "id": "gi-epitome-invocation-2026-11-24",
-      "gameId": "gi",
-      "title": "Epitome Invocation",
-      "type": "BANNER",
-      "subType": "Weapon Event Wish",
-      "startRaw": "2026-11-24T18:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Epitome_Invocation_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133710"
-    },
-    {
-      "id": "gi-harmonious-abundance-2026-11-24",
-      "gameId": "gi",
-      "title": "Harmonious Abundance",
-      "type": "BANNER",
-      "subType": "Character Event Wish",
-      "startRaw": "2026-11-24T18:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f9/Harmonious_Abundance_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133705"
-    },
-    {
-      "id": "gi-names-forged-beneath-blazing-skies-2026-11-24",
-      "gameId": "gi",
-      "title": "Names Forged Beneath Blazing Skies",
-      "type": "BANNER",
-      "subType": "Chronicled Wish",
-      "startRaw": "2026-11-24T18:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/df/Names_Forged_Beneath_Blazing_Skies_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133712"
-    },
-    {
-      "id": "gi-ya-hoho-compendium-2026-11-24",
-      "gameId": "gi",
-      "title": "Ya-hoho! Compendium",
-      "type": "BANNER",
-      "subType": "Character Event Wish",
-      "startRaw": "2026-11-24T18:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-15T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c8/Ya-hoho%21_Compendium_2026-11-24.png/revision/latest/scale-to-width-down/450?cb=20261119133708"
     },
     {
       "id": "gi-imaginarium-theater-seasons-2026-12-01",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:05:16Z",
+  "updatedAt": "2026-12-26T21:12:53Z",
   "games": [
     {
       "id": "hsr",
@@ -295,6 +295,19 @@
       "startRaw": "2026-12-25T12:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2027-02-10T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
+      "id": "endfield-endfield-booth-at-comic-market-109-tokyo-2026-12-28",
+      "gameId": "endfield",
+      "title": "Endfield booth at Comic Market 109 (Tokyo)",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2026-12-28T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2026-12-31T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"

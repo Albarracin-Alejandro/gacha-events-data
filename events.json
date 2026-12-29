@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:11:36Z",
+  "updatedAt": "2026-12-29T22:56:42Z",
   "games": [
     {
       "id": "hsr",
@@ -365,6 +365,19 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
+      "id": "endfield-festive-gifts-oroberyl-3000-basic-hh-permit-5-farsight-6-swo-2027-01-07",
+      "gameId": "endfield",
+      "title": "Festive Gifts: Oroberyl ×3000, Basic HH Permit ×5, Farsight 6★ (Sword)",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2027-01-07T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-28T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
       "id": "endfield-1st-anniversary-festival-korea-2027-01-08",
       "gameId": "endfield",
       "title": "1st Anniversary Festival (Korea)",
@@ -399,6 +412,19 @@
       "startRaw": "2027-01-11T12:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2027-02-22T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FBC02D",
+      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
+    },
+    {
+      "id": "endfield-endfield-at-tobu-zoo-japan-2027-01-16",
+      "gameId": "endfield",
+      "title": "Endfield at Tobu Zoo (Japan)",
+      "type": "EVENTO",
+      "subType": "Event",
+      "startRaw": "2027-01-16T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-03-28T03:59:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
@@ -674,7 +700,7 @@
       "endRaw": "2027-01-18T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
-      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest/scale-to-width-down/450?cb=20261204135518"
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest/scale-to-width-down/450?cb=20261229143412"
     },
     {
       "id": "gi-strategic-planning-insightful-inquiry",

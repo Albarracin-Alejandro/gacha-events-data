@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:21:46Z",
+  "updatedAt": "2026-12-30T23:47:37Z",
   "games": [
     {
       "id": "hsr",
@@ -497,7 +497,7 @@
     {
       "id": "gi-to-temper-thyself-and-journey-far-2026-11-02",
       "gameId": "gi",
-      "title": "To Temper Thyself and Journey Far",
+      "title": "To Temper Thyself and Journey Far Cycle 6",
       "type": "EVENTO",
       "subType": "In-Game Event",
       "startRaw": "2026-11-02T04:00:00",
@@ -727,6 +727,45 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#AB47BC",
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest/scale-to-width-down/450?cb=20261229143412"
+    },
+    {
+      "id": "gi-the-wind-s-refrain-the-flower-s-name-power-rovers",
+      "gameId": "gi",
+      "title": "The Wind's Refrain, the Flower's Name: Power Rovers",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-31T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-18T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/97/Power_Rovers.png/revision/latest/scale-to-width-down/450?cb=20261230182410"
+    },
+    {
+      "id": "gi-the-wind-s-refrain-the-flower-s-name-sky-racer",
+      "gameId": "gi",
+      "title": "The Wind's Refrain, the Flower's Name: Sky Racer",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-31T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-18T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f3/Sky_Racer.png/revision/latest/scale-to-width-down/450?cb=20261230182407"
+    },
+    {
+      "id": "gi-the-wind-s-refrain-the-flower-s-name-true-witch-hunter",
+      "gameId": "gi",
+      "title": "The Wind's Refrain, the Flower's Name: True Witch Hunter",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-31T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-18T03:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#AB47BC",
+      "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/9e/True_Witch_Hunter.png/revision/latest/scale-to-width-down/450?cb=20261230182409"
     },
     {
       "id": "gi-strategic-planning-insightful-inquiry",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:40:12Z",
+  "updatedAt": "2026-12-31T22:56:55Z",
   "games": [
     {
       "id": "hsr",
@@ -259,32 +259,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_belt.png"
-    },
-    {
-      "id": "endfield-anniversary-giveaway-on-x-50-gift-cards-2026-12-24",
-      "gameId": "endfield",
-      "title": "Anniversary giveaway on X: 50 gift cards",
-      "type": "EVENTO",
-      "subType": "Event",
-      "startRaw": "2026-12-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-31T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
-    },
-    {
-      "id": "endfield-holiday-giveaway-on-x-250-prizes-2026-12-25",
-      "gameId": "endfield",
-      "title": "Holiday giveaway on X: 250 prizes",
-      "type": "EVENTO",
-      "subType": "Event",
-      "startRaw": "2026-12-25T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-31T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
       "id": "endfield-round1-collaboration-part-2-japan-2026-12-25",
@@ -989,19 +963,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0c/Event_Stellar_Companions_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111055537"
     },
     {
-      "id": "hsr-the-fluffy-movie-overheated",
-      "gameId": "hsr",
-      "title": "The Fluffy Movie: Overheated",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
-    },
-    {
       "id": "hsr-a-comedy-of-stars-2026-11-11",
       "gameId": "hsr",
       "title": "A Comedy of Stars",
@@ -1039,6 +1000,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ec/Event_Relic_Recon.png/revision/latest/scale-to-width-down/450?cb=20251105025213"
+    },
+    {
+      "id": "hsr-the-fluffy-movie-overheated",
+      "gameId": "hsr",
+      "title": "The Fluffy Movie: Overheated",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-11-11T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2026-12-23T03:59:00+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
     },
     {
       "id": "hsr-apocalyptic-shadow-2026-11-16",
@@ -1184,9 +1158,9 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/78/Event_Gift_of_Odyssey_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261211201712"
     },
     {
-      "id": "hsr-fashion-guide-of-the-cosmos-carefree-wandering",
+      "id": "hsr-en-nah-arcadia-symphony",
       "gameId": "hsr",
-      "title": "Fashion Guide of the Cosmos: Carefree Wandering",
+      "title": "\"En-nah\" Arcadia Symphony!",
       "type": "EVENTO",
       "subType": "In-Game Event",
       "startRaw": "2026-12-23T11:00:00+08:00",
@@ -1194,7 +1168,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/19/Event_Fashion_Guide_of_the_Cosmos_Carefree_Wandering.png/revision/latest/scale-to-width-down/450?cb=20261223031348"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3f/Event_En-nah_Arcadia_Symphony%21.png/revision/latest/scale-to-width-down/450?cb=20261223155241"
     },
     {
       "id": "hsr-nameless-honor-2026-12-23",
@@ -1208,6 +1182,19 @@
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/28/Event_Nameless_Honor.png/revision/latest/scale-to-width-down/450?cb=20240325033859"
+    },
+    {
+      "id": "hsr-fashion-guide-of-the-cosmos-carefree-wandering",
+      "gameId": "hsr",
+      "title": "Fashion Guide of the Cosmos: Carefree Wandering",
+      "type": "EVENTO",
+      "subType": "In-Game Event",
+      "startRaw": "2026-12-23T11:00:00+08:00",
+      "startMode": "GLOBAL",
+      "endRaw": "2027-02-01T03:59:59+08:00",
+      "endMode": "GLOBAL",
+      "colorHex": "#5C6BC0",
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/19/Event_Fashion_Guide_of_the_Cosmos_Carefree_Wandering.png/revision/latest/scale-to-width-down/450?cb=20261223031348"
     },
     {
       "id": "hsr-intersecting-melodies",
@@ -2105,58 +2092,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/21/Event_The_Final_Callback_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061204"
-    },
-    {
-      "id": "zzz-final-act-s-nocturne-2027-01-01",
-      "gameId": "zzz",
-      "title": "Final Act's Nocturne",
-      "type": "BANNER",
-      "subType": "Exclusive Channel",
-      "startRaw": "2027-01-01T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-21T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
-    },
-    {
-      "id": "zzz-practiced-perfection-2027-01-01",
-      "gameId": "zzz",
-      "title": "Practiced Perfection",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2027-01-01T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-12T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
-    },
-    {
-      "id": "zzz-requiem-araneae-2027-01-01",
-      "gameId": "zzz",
-      "title": "Requiem Araneae",
-      "type": "BANNER",
-      "subType": "W-Engine Channel",
-      "startRaw": "2027-01-01T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-21T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
-    },
-    {
-      "id": "zzz-sworn-to-noble-courage-2027-01-01",
-      "gameId": "zzz",
-      "title": "Sworn to Noble Courage",
-      "type": "BANNER",
-      "subType": "Exclusive Channel",
-      "startRaw": "2027-01-01T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-01-12T14:59:59",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FF7043",
-      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4a/Burning_Night_Into_Day_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061158"
     }
   ]
 }

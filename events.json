@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:08:22Z",
+  "updatedAt": "2027-01-01T22:59:59Z",
   "games": [
     {
       "id": "hsr",
@@ -843,7 +843,7 @@
       "endRaw": "2026-12-23T06:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-come-with-me-take-the-journey-2026-11-11",
@@ -976,32 +976,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0c/Event_Stellar_Companions_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111055537"
     },
     {
-      "id": "hsr-a-comedy-of-stars-2026-11-11",
-      "gameId": "hsr",
-      "title": "A Comedy of Stars",
-      "type": "BANNER",
-      "subType": "Character Event Warp",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
-      "id": "hsr-brilliant-fixation-2026-11-11",
-      "gameId": "hsr",
-      "title": "Brilliant Fixation",
-      "type": "BANNER",
-      "subType": "Light Cone Event Warp",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/4/46/Brilliant_Fixation_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210530"
-    },
-    {
       "id": "hsr-relic-recon-2026-11-11",
       "gameId": "hsr",
       "title": "Relic Recon",
@@ -1038,7 +1012,7 @@
       "endRaw": "2026-12-28T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-pure-fiction-2026-11-30",
@@ -1051,46 +1025,7 @@
       "endRaw": "2027-01-11T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
-    },
-    {
-      "id": "hsr-aptitude-showcase-2026-12-02",
-      "gameId": "hsr",
-      "title": "Aptitude Showcase",
-      "type": "EVENTO",
-      "subType": "Character Trial",
-      "startRaw": "2026-12-02T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/59/Aptitude_Showcase_-_Aeon_%E2%98%85_Aha%2C_Acheron%2C_Dan_Heng_%E2%80%A2_Imbibitor_Lunae%2C_Jing_Yuan%2C_Asta%2C_Lynx%2C_Yukong.png/revision/latest/scale-to-width-down/450?cb=20261202185800"
-    },
-    {
-      "id": "hsr-coalesced-truths-2026-12-02",
-      "gameId": "hsr",
-      "title": "Coalesced Truths",
-      "type": "BANNER",
-      "subType": "Light Cone Event Warp",
-      "startRaw": "2026-12-02T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/23/Coalesced_Truths_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175439"
-    },
-    {
-      "id": "hsr-indelible-coterie-2026-12-02",
-      "gameId": "hsr",
-      "title": "Indelible Coterie",
-      "type": "BANNER",
-      "subType": "Character Event Warp",
-      "startRaw": "2026-12-02T12:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-22T15:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/04/Indelible_Coterie_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202175434"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-realm-of-the-strange-2026-12-11",
@@ -1116,7 +1051,7 @@
       "endRaw": "2027-01-25T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-divergent-universe-cyclical-extrapolation-2026-12-21",
@@ -1129,7 +1064,7 @@
       "endRaw": "2026-12-28T03:59:59",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-anomaly-arbitration-2026-12-23",
@@ -1142,7 +1077,7 @@
       "endRaw": "2027-02-01T06:00:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-aptitude-showcase-2026-12-23",
@@ -1285,7 +1220,7 @@
       "endRaw": "2027-02-08T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-planar-fissure-2027-01-04",
@@ -1311,7 +1246,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "hsr-over-the-gilded-tides-2027-01-13",
@@ -1324,7 +1259,7 @@
       "endRaw": "2027-02-01T03:59:59+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0b/A_Comedy_of_Stars_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111210523"
+      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
       "id": "nte-fandom-android-dreams",
@@ -1376,7 +1311,7 @@
       "endRaw": "2026-12-23T05:59:00+08:00",
       "endMode": "GLOBAL",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/ee/Hunter%27s_Crucible_Icon.png/revision/latest?cb=20261112032039"
+      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/ee/Hunter%27s_Crucible_Icon.png/revision/latest?cb=20261229230722"
     },
     {
       "id": "nte-fandom-magic-lucky-flip",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:31:20Z",
+  "updatedAt": "2027-01-01T14:08:22Z",
   "games": [
     {
       "id": "hsr",
@@ -2937,6 +2937,58 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FF7043",
       "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/21/Event_The_Final_Callback_2026-12-02.png/revision/latest/scale-to-width-down/450?cb=20261202061204"
+    },
+    {
+      "id": "zzz-final-act-s-nocturne-2027-01-01",
+      "gameId": "zzz",
+      "title": "Final Act's Nocturne",
+      "type": "BANNER",
+      "subType": "Exclusive Channel",
+      "startRaw": "2027-01-01T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-21T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/da/Final_Act%27s_Nocturne_2027-01-01.png/revision/latest/scale-to-width-down/450?cb=20270101132019"
+    },
+    {
+      "id": "zzz-practiced-perfection-2027-01-01",
+      "gameId": "zzz",
+      "title": "Practiced Perfection",
+      "type": "BANNER",
+      "subType": "W-Engine Channel",
+      "startRaw": "2027-01-01T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-12T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b6/Practiced_Perfection_2027-01-01.png/revision/latest/scale-to-width-down/450?cb=20261231235226"
+    },
+    {
+      "id": "zzz-requiem-araneae-2027-01-01",
+      "gameId": "zzz",
+      "title": "Requiem Araneae",
+      "type": "BANNER",
+      "subType": "W-Engine Channel",
+      "startRaw": "2027-01-01T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-21T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/36/Requiem_Araneae_2027-01-01.png/revision/latest/scale-to-width-down/450?cb=20261231235258"
+    },
+    {
+      "id": "zzz-sworn-to-noble-courage-2027-01-01",
+      "gameId": "zzz",
+      "title": "Sworn to Noble Courage",
+      "type": "BANNER",
+      "subType": "Exclusive Channel",
+      "startRaw": "2027-01-01T12:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-12T14:59:59",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#FF7043",
+      "imageUrl": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/38/Sworn_to_Noble_Courage_2027-01-01.png/revision/latest/scale-to-width-down/450?cb=20270101132021"
     }
   ]
 }

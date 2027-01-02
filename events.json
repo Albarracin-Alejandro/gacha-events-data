@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:58:30Z",
+  "updatedAt": "2027-01-02T12:47:34Z",
   "games": [
     {
       "id": "hsr",
@@ -53,19 +53,6 @@
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
     },
     {
-      "id": "endfield-chartered-headhunting-2026-11-24",
-      "gameId": "endfield",
-      "title": "Chartered Headhunting",
-      "type": "BANNER",
-      "subType": "Chartered Headhunting",
-      "startRaw": "2026-11-24T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/charhorheadicon/chr_0040_sweetpie.png"
-    },
-    {
       "id": "endfield-array-building-mend-the-old-gash-2026-11-24",
       "gameId": "endfield",
       "title": "Array Building: Mend the Old Gash",
@@ -116,19 +103,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#FBC02D",
       "imageUrl": "https://endfieldtools.dev/assets/images/endfield/menuglyph/login_btn_notice.png"
-    },
-    {
-      "id": "endfield-12-09-2026-12-02",
-      "gameId": "endfield",
-      "title": "12.09 (Umbral Monument)",
-      "type": "ENDGAME",
-      "subType": "Umbral Monument",
-      "startRaw": "2026-12-02T12:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#FBC02D",
-      "imageUrl": "https://endfieldtools.dev/assets/images/endfield/activity/activity_tab_bg_highdifficulty_v1d7.png"
     },
     {
       "id": "endfield-3-000-oroberyl-gift-1-000-a-day-for-3-days-2026-12-12",
@@ -833,175 +807,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/21/Overflowing_Favor_2026-10-26.png/revision/latest/scale-to-width-down/450?cb=20261024120142"
     },
     {
-      "id": "hsr-anomaly-arbitration-2026-11-11",
-      "gameId": "hsr",
-      "title": "Anomaly Arbitration: 4.7",
-      "type": "ENDGAME",
-      "subType": "Anomaly Arbitration",
-      "startRaw": "2026-11-11T06:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T06:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
-    },
-    {
-      "id": "hsr-come-with-me-take-the-journey-2026-11-11",
-      "gameId": "hsr",
-      "title": "Come With Me, Take the Journey",
-      "type": "EVENTO",
-      "subType": "Web Event",
-      "startRaw": "2026-11-11T07:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T06:00:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6c/Event_Come_With_Me%2C_Take_the_Journey_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111045412"
-    },
-    {
-      "id": "hsr-affinitive-starveil",
-      "gameId": "hsr",
-      "title": "Affinitive Starveil",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/68/Event_Affinitive_Starveil.png/revision/latest/scale-to-width-down/450?cb=20261111054450"
-    },
-    {
-      "id": "hsr-aha-reckons-you-need-this",
-      "gameId": "hsr",
-      "title": "Aha Reckons You Need This",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/92/Event_Aha_Reckons_You_Need_This.png/revision/latest/scale-to-width-down/450?cb=20261111055513"
-    },
-    {
-      "id": "hsr-claim-your-parcel",
-      "gameId": "hsr",
-      "title": "Claim Your Parcel",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6e/Event_Claim_Your_Parcel.png/revision/latest/scale-to-width-down/450?cb=20261111055520"
-    },
-    {
-      "id": "hsr-cosmic-aesthetics-phantasia-showstage",
-      "gameId": "hsr",
-      "title": "Cosmic Aesthetics: Phantasia Showstage",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/450?cb=20261111024315"
-    },
-    {
-      "id": "hsr-don-t-go-home-empty-handed",
-      "gameId": "hsr",
-      "title": "Don't Go Home Empty-Handed",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c8/Event_Don%27t_Go_Home_Empty-Handed.png/revision/latest/scale-to-width-down/450?cb=20261111055526"
-    },
-    {
-      "id": "hsr-interastral-peace-gala-road-to-fame",
-      "gameId": "hsr",
-      "title": "Interastral Peace Gala: Road to Fame",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c7/Event_Interastral_Peace_Gala_Road_to_Fame.png/revision/latest/scale-to-width-down/450?cb=20261110211416"
-    },
-    {
-      "id": "hsr-magic-invitation",
-      "gameId": "hsr",
-      "title": "Magic Invitation",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/450?cb=20261111055532"
-    },
-    {
-      "id": "hsr-myriad-symphony",
-      "gameId": "hsr",
-      "title": "Myriad Symphony",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/ca/Event_Myriad_Symphony.png/revision/latest/scale-to-width-down/450?cb=20261111050751"
-    },
-    {
-      "id": "hsr-stellar-companions-2026-11-11",
-      "gameId": "hsr",
-      "title": "Stellar Companions",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/0c/Event_Stellar_Companions_2026-11-11.png/revision/latest/scale-to-width-down/450?cb=20261111055537"
-    },
-    {
-      "id": "hsr-relic-recon-2026-11-11",
-      "gameId": "hsr",
-      "title": "Relic Recon",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ec/Event_Relic_Recon.png/revision/latest/scale-to-width-down/450?cb=20251105025213"
-    },
-    {
-      "id": "hsr-the-fluffy-movie-overheated",
-      "gameId": "hsr",
-      "title": "The Fluffy Movie: Overheated",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T03:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/450?cb=20261110211418"
-    },
-    {
       "id": "hsr-apocalyptic-shadow-2026-11-16",
       "gameId": "hsr",
       "title": "Apocalyptic Shadow: 4.7",
@@ -1026,19 +831,6 @@
       "endMode": "SERVER_TIME",
       "colorHex": "#5C6BC0",
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
-    },
-    {
-      "id": "hsr-realm-of-the-strange-2026-12-11",
-      "gameId": "hsr",
-      "title": "Realm of the Strange",
-      "type": "EVENTO",
-      "subType": "Double Drops",
-      "startRaw": "2026-12-11T04:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-23T03:59:59+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#5C6BC0",
-      "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest/scale-to-width-down/450?cb=20260726044507"
     },
     {
       "id": "hsr-memory-of-chaos-2026-12-14",
@@ -1262,162 +1054,6 @@
       "imageUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/39/Bygone_Reminiscence_2026-12-23.png/revision/latest/scale-to-width-down/450?cb=20261224065719"
     },
     {
-      "id": "nte-fandom-android-dreams",
-      "gameId": "nte",
-      "title": "Android Dreams",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
-    },
-    {
-      "id": "nte-nb-city-logistics-2026-11-11",
-      "gameId": "nte",
-      "title": "City Logistics",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-fandom-full-tank-ahead",
-      "gameId": "nte",
-      "title": "Full Tank Ahead",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/f/f1/Full_Tank_Ahead.png/revision/latest/scale-to-width-down/450?cb=20261215232955"
-    },
-    {
-      "id": "nte-fandom-hunter-s-crucible",
-      "gameId": "nte",
-      "title": "Hunter's Crucible",
-      "type": "ENDGAME",
-      "subType": "Hunter's Crucible",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/e/ee/Hunter%27s_Crucible_Icon.png/revision/latest?cb=20261229230722"
-    },
-    {
-      "id": "nte-fandom-magic-lucky-flip",
-      "gameId": "nte",
-      "title": "Magic Lucky Flip",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/5/53/Magic_Lucky_Flip.png/revision/latest/scale-to-width-down/450?cb=20261222205316"
-    },
-    {
-      "id": "nte-fandom-offline-equations",
-      "gameId": "nte",
-      "title": "Offline Equations",
-      "type": "BANNER",
-      "subType": "Limited Board",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/8/83/Offline_Equations.jpg/revision/latest/scale-to-width-down/450?cb=20261130142627"
-    },
-    {
-      "id": "nte-nb-circle-gifts-2026-11-11",
-      "gameId": "nte",
-      "title": "Circle Gifts",
-      "type": "EVENTO",
-      "subType": "Login Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-open-roads-ahead-2026-11-11",
-      "gameId": "nte",
-      "title": "Open Roads Ahead",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-11T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-full-tank-ahead-2026-11-19",
-      "gameId": "nte",
-      "title": "Full Tank Ahead",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-19T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-fishing-frenzy-2026-11-23",
-      "gameId": "nte",
-      "title": "Fishing Frenzy",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-11-23T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-tycoon-s-deck-2026-12-02",
-      "gameId": "nte",
-      "title": "Tycoon's Deck",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-02T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
-      "id": "nte-nb-magic-lucky-flip-2026-12-10",
-      "gameId": "nte",
-      "title": "Magic Lucky Flip",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-10T11:00:00+08:00",
-      "startMode": "GLOBAL",
-      "endRaw": "2026-12-23T05:59:00+08:00",
-      "endMode": "GLOBAL",
-      "colorHex": "#EC407A",
-      "imageUrl": "https://www.ntebuild.com/images/drip-marketing/drip-elyms.webp"
-    },
-    {
       "id": "nte-beyond-the-rails-2026-12-17",
       "gameId": "nte",
       "title": "Beyond the Rails: 16",
@@ -1428,7 +1064,7 @@
       "endRaw": "2026-12-31T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://www.ntebuild.com/images/cards/nte-drip-nitsa-card.webp"
     },
     {
       "id": "nte-nb-4-2026-12-23",
@@ -1597,7 +1233,7 @@
       "endRaw": "2027-01-14T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://www.ntebuild.com/images/cards/nte-drip-nitsa-card.webp"
     },
     {
       "id": "nte-nb-zero-s-companion-2026-12-31",
@@ -1701,7 +1337,7 @@
       "endRaw": "2027-01-28T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://www.ntebuild.com/images/cards/nte-drip-nitsa-card.webp"
     },
     {
       "id": "nte-nb-pixel-surge-2027-01-18",
@@ -1740,7 +1376,7 @@
       "endRaw": "2027-02-11T04:00:00",
       "endMode": "SERVER_TIME",
       "colorHex": "#EC407A",
-      "imageUrl": "https://static.wikia.nocookie.net/neverness-to-everness/images/0/0a/Android_Dreams_2026-11-11.jpg/revision/latest/scale-to-width-down/450?cb=20261110164042"
+      "imageUrl": "https://www.ntebuild.com/images/cards/nte-drip-nitsa-card.webp"
     },
     {
       "id": "nte-nb-hethereau-residents-guide-2027-03-26",
@@ -2575,19 +2211,6 @@
       "imageUrl": "https://www.ntebuild.com/images/ui/items/annulith.webp"
     },
     {
-      "id": "wuwa-g8-new-federation-encounters-2026-12-12",
-      "gameId": "wuwa",
-      "title": "New Federation Encounters",
-      "type": "EVENTO",
-      "subType": "In-Game Event",
-      "startRaw": "2026-12-12T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2026-12-22T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/6uhdkgln84d4oa2wstslajnfircu"
-    },
-    {
       "id": "wuwa-g8-ascendant-aces-2026-12-22",
       "gameId": "wuwa",
       "title": "Ascendant Aces",
@@ -2666,19 +2289,6 @@
       "imageUrl": "https://img.game8.co/z3onrtwwiloxyw8gt358vqicc0so"
     },
     {
-      "id": "wuwa-g8-tower-of-adversity-2026-12-22",
-      "gameId": "wuwa",
-      "title": "Tower of Adversity",
-      "type": "ENDGAME",
-      "subType": "Tower of Adversity",
-      "startRaw": "2026-12-22T10:00:00",
-      "startMode": "SERVER_TIME",
-      "endRaw": "2027-02-01T03:59:00",
-      "endMode": "SERVER_TIME",
-      "colorHex": "#26A69A",
-      "imageUrl": "https://img.game8.co/73xl63xit0bx6c1sddzuiqqbdglj"
-    },
-    {
       "id": "wuwa-g8-traces-of-the-past-2026-12-31",
       "gameId": "wuwa",
       "title": "Traces of the Past",
@@ -2697,6 +2307,19 @@
       "title": "Bountiful Crescendo",
       "type": "EVENTO",
       "subType": "Double Drops",
+      "startRaw": "2027-01-07T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-01-14T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/4275761/9da27892047354ac11aa10f31f884f89.png/show"
+    },
+    {
+      "id": "wuwa-g8-tower-of-adversity-2027-01-07",
+      "gameId": "wuwa",
+      "title": "Tower of Adversity",
+      "type": "ENDGAME",
+      "subType": "Tower of Adversity",
       "startRaw": "2027-01-07T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2027-01-14T03:59:00",
@@ -2731,6 +2354,19 @@
       "imageUrl": "https://img.game8.co/wgx2wyfkl07jlljljylp4d4w39t4"
     },
     {
+      "id": "wuwa-g8-tower-of-adversity-2027-01-14",
+      "gameId": "wuwa",
+      "title": "Tower of Adversity",
+      "type": "ENDGAME",
+      "subType": "Tower of Adversity",
+      "startRaw": "2027-01-14T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-02-01T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/wgx2wyfkl07jlljljylp4d4w39t4"
+    },
+    {
       "id": "wuwa-g8-beyond-the-waves-2027-01-21",
       "gameId": "wuwa",
       "title": "Beyond the Waves",
@@ -2744,11 +2380,37 @@
       "imageUrl": "https://img.game8.co/4629160/7165f41a8c92ad69083fce902214ace0.png/show"
     },
     {
+      "id": "wuwa-g8-tower-of-adversity-2027-01-21",
+      "gameId": "wuwa",
+      "title": "Tower of Adversity",
+      "type": "ENDGAME",
+      "subType": "Tower of Adversity",
+      "startRaw": "2027-01-21T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-02-01T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/4629160/7165f41a8c92ad69083fce902214ace0.png/show"
+    },
+    {
       "id": "wuwa-g8-chord-cleansing-2027-01-25",
       "gameId": "wuwa",
       "title": "Chord Cleansing",
       "type": "EVENTO",
       "subType": "Double Drops",
+      "startRaw": "2027-01-25T10:00:00",
+      "startMode": "SERVER_TIME",
+      "endRaw": "2027-02-01T03:59:00",
+      "endMode": "SERVER_TIME",
+      "colorHex": "#26A69A",
+      "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show"
+    },
+    {
+      "id": "wuwa-g8-tower-of-adversity-2027-01-25",
+      "gameId": "wuwa",
+      "title": "Tower of Adversity",
+      "type": "ENDGAME",
+      "subType": "Tower of Adversity",
       "startRaw": "2027-01-25T10:00:00",
       "startMode": "SERVER_TIME",
       "endRaw": "2027-02-01T03:59:00",
